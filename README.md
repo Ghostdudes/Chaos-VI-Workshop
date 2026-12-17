@@ -32,7 +32,10 @@ To submit one:
    }
    ```
 
-3. Add your `.lua` files next to it, and any sounds your effects play (`.mp3`, `.ogg`, `.wav` or `.flac`, named in an effect as `sound = "boom.ogg"`). Nothing else: no folders, DLLs or compiled Lua.
+3. Add your `.lua` files next to it, and any sounds (`.mp3`, `.ogg`, `.wav` or `.flac`). A sound named like an effect's
+   `.lua` file is that effect's sound (`boom.lua` plays `boom.ogg`), whichever pack the effect is in, so a pack can also
+   be just sounds for other packs' effects (Chaos VI's own included: `launch_traffic.ogg` for Launch Traffic). Nothing
+   else: no folders, DLLs or compiled Lua.
 4. Open a pull request. The pack goes live once the pull request is merged.
 
 **Updating a pack:** change its files and raise `version` in its `pack.json` in the same pull request, so players see

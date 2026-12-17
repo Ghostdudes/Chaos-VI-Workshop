@@ -19,15 +19,14 @@ How to write effects is in Chaos VI's [Lua pack guide](https://github.com/Ghostd
 
 To submit one:
 
-1. Fork this repo and add your pack as `packs/<your-pack>/`. The folder name is the pack's id: 2-40 lower-case letters,
-   digits or dashes, such as `drunk-traffic`.
+1. Fork this repo and add your pack as `packs/<your-pack>/`. The folder name is the pack's id
 2. Put a `pack.json` in it with all five keys:
 
    ```json
    {
-     "name": "Drunk Traffic",
+     "name": "Name Here",
      "author": "Your name",
-     "description": "One or two sentences on what the pack's effects do.",
+     "description": "One or two sentences on the pack",
      "version": "1.0.0",
      "link": "https://github.com/you"
    }
@@ -44,7 +43,6 @@ insists), so players see there's an update.
 - Lua only, up to 256 KB a file and 1 MB a pack.
 - Pack names and effect names must be unique across the workshop, and can't reuse Chaos VI's built-in effect names
   (Chaos VI would refuse the clash). Test your pack in game first; ViceHook.log lists any effect Chaos VI refused.
-- Nothing hateful, sexual or aimed at real people, and nothing that only works online.
 - Only submit work that's yours, or that you have permission to share. By submitting, you share your pack under this
   repo's MIT license.
 

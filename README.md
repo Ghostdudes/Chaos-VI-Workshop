@@ -5,7 +5,7 @@ plain-text Lua: a Lua pack can't read or write files, go online or run programs,
 
 ## Installing a pack
 
-1. Open the pack's folder under [`packs`](packs) and download its files (`pack.json` and every `.lua` file).
+1. Open the pack's folder under [`packs`](packs) and download its files (`pack.json`, every `.lua` file and any sounds).
 2. Put them in a folder of their own in the game's mods folder: `mods\ChaosVI\effects\<pack folder>\`.
 3. Restart the game, or use **Reload Effects** in Chaos VI's menu (Ctrl+.) > Chaos VI Settings > Developer Options.
 
@@ -32,15 +32,18 @@ To submit one:
    }
    ```
 
-3. Add your `.lua` files next to it. Nothing else: no folders, sounds, DLLs or compiled Lua.
-4. Open a pull request. A check runs on it; fix anything it reports. The pack goes live once the pull request is merged.
+3. Add your `.lua` files next to it, and any sounds your effects play (`.mp3`, `.ogg`, `.wav` or `.flac`, named in an effect as `sound = "boom.ogg"`). Nothing else: no folders, DLLs or compiled Lua.
+4. Open a pull request. The pack goes live once the pull request is merged.
 
-**Updating a pack:** change its files and raise `version` in its `pack.json` in the same pull request (the check
-insists), so players see there's an update.
+**Updating a pack:** change its files and raise `version` in its `pack.json` in the same pull request, so players see
+there's an update.
 
 ### Rules
 
-- Lua only, up to 256 KB a file and 1 MB a pack.
+- Lua and sounds only: up to 1 MB a `.lua` file, 10 MB a sound, and 50 MB and 256 files a pack. Chaos VI's Workshop
+  page leaves out a pack over these limits.
+- Only use sounds you have the right to share (your own, or ones whose licence allows it): no sounds taken from games,
+  films or music.
 - Pack names and effect names must be unique across the workshop, and can't reuse Chaos VI's built-in effect names
   (Chaos VI would refuse the clash). Test your pack in game first; ViceHook.log lists any effect Chaos VI refused.
 - Only submit work that's yours, or that you have permission to share. By submitting, you share your pack under this
@@ -52,5 +55,4 @@ insists), so players see there's an update.
 and SHA-256, and the effects it declares. It's rebuilt automatically whenever a pack changes on `main`. A pack's files
 are at `<raw><id>/<path>`, where `raw` is given at the top of the index.
 
-`python tools/workshop.py check` runs the same check as pull requests; `python tools/workshop.py index` rebuilds the
-index.
+`python tools/workshop.py index` rebuilds it.

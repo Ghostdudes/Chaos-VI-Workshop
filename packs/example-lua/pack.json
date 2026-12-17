@@ -1,0 +1,7 @@
+{
+  "name": "Example Lua",
+  "author": "Ghostdudes",
+  "description": "Five small effects showing how a Lua pack works: a placeholder to copy, calling game commands, nearby vehicles, waiting, spawning and a timed effect. They start off; give them a weight to try them.",
+  "version": "1.0.0",
+  "link": "https://github.com/Ghostdudes/Chaos-VI"
+}

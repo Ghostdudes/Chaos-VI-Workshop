@@ -1,0 +1,79 @@
+{
+ "format": 1,
+ "raw": "https://raw.githubusercontent.com/Ghostdudes/Chaos-VI-Workshop/main/packs/",
+ "packs": [
+  {
+   "id": "example-lua",
+   "name": "Example Lua",
+   "author": "Ghostdudes",
+   "description": "Five small effects showing how a Lua pack works: a placeholder to copy, calling game commands, nearby vehicles, waiting, spawning and a timed effect. They start off; give them a weight to try them.",
+   "version": "1.0.0",
+   "link": "https://github.com/Ghostdudes/Chaos-VI",
+   "updated": "2026-12-16T19:53:26-05:00",
+   "files": [
+    {
+     "path": "bouncy_vehicles.lua",
+     "size": 2372,
+     "sha256": "eee8c8c2d6d00f9c7fa38d19b0b4a673f100123fba1250c1d92d923cef0beef1"
+    },
+    {
+     "path": "explosion.lua",
+     "size": 578,
+     "sha256": "41790ee9f8abc18ec5b1f7088d6f098d7a0e9e1bfc4bdb4583054bf7ad49706f"
+    },
+    {
+     "path": "heal_me.lua",
+     "size": 544,
+     "sha256": "fa0306cddfd0a77ea3a2dd77647306ecd9363351b44c1de3e4b54dbb60af6a1b"
+    },
+    {
+     "path": "pack.json",
+     "size": 346,
+     "sha256": "af34e36f73f6489473a57000a127f86c1cff4b5a1494990920d8cfeef179b52b"
+    },
+    {
+     "path": "placeholder.lua",
+     "size": 715,
+     "sha256": "580665c43e4dbed1cd928c485ec8794d7c96fdfcdd818523610f97edbba52505"
+    },
+    {
+     "path": "surprise_bmx.lua",
+     "size": 695,
+     "sha256": "015eb0ec8a1f4502afc85328333906e5a04811e34ecaf190f8d98e5ce8382872"
+    }
+   ],
+   "effects": [
+    {
+     "name": "Bouncy Vehicles",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Every vehicle near you, yours too, bounces hard off whatever it touches."
+    },
+    {
+     "name": "Explosion",
+     "type": "instant",
+     "category": "Player",
+     "desc": "You explode."
+    },
+    {
+     "name": "Heal Me",
+     "type": "instant",
+     "category": "Player",
+     "desc": "Puts your health back to full."
+    },
+    {
+     "name": "Placeholder",
+     "type": "short",
+     "category": "Example",
+     "desc": "Does nothing; copy it to start a new effect."
+    },
+    {
+     "name": "Surprise BMX",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "A BMX appears in front of you."
+    }
+   ]
+  }
+ ]
+}

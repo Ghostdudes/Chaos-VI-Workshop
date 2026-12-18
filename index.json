@@ -74,6 +74,129 @@
      "desc": "A BMX appears in front of you."
     }
    ]
+  },
+  {
+   "id": "more-chaos",
+   "name": "More Chaos",
+   "author": "Ghostdudes",
+   "description": "A Collection of various new effects for Chaos VI",
+   "version": "1.02",
+   "link": "https://github.com/Ghostdudes/Chaos-VI",
+   "updated": "2026-12-18T19:55:55+00:00",
+   "files": [
+    {
+     "path": "big_ass_iguana.lua",
+     "size": 2835,
+     "sha256": "3636abc7869390f53eddf5db77370814654227de2146d1427c8f2ce456943592"
+    },
+    {
+     "path": "interior_crocodile_alligator.lua",
+     "size": 1423,
+     "sha256": "78b2cb58bd5e15151b827ab9f903ff58b5f348a66916b6b9d25e5eb055c8ccce"
+    },
+    {
+     "path": "jumpy_props.lua",
+     "size": 3889,
+     "sha256": "dface4ecdd512be65eabb9a1c173d592cc7c9614674add3711edffe234e7a935"
+    },
+    {
+     "path": "kitty_kitty.lua",
+     "size": 3682,
+     "sha256": "584db4f2ddba5453c134bfa3b20c0bb1872d828392cf6d3ff1acbfb8b6dc6d70"
+    },
+    {
+     "path": "pack.json",
+     "size": 195,
+     "sha256": "25de2d281369f59a5591d61e99aed74cdb7b4d7ef66115a75d65f4362a7d99ba"
+    },
+    {
+     "path": "spammy_doors.lua",
+     "size": 1697,
+     "sha256": "a48c5361e97516e7ee14a98d794ba658717b3e42ab141bf22f24ac002e554f09"
+    },
+    {
+     "path": "spinning_props.lua",
+     "size": 2882,
+     "sha256": "8a95e65180634f39ce55c6e32229f62ba80e6d211cca681c5dcf3fb489436b3a"
+    },
+    {
+     "path": "spinny_peds.lua",
+     "size": 1551,
+     "sha256": "9c5a3a11445be5072d49cc694be84849aa73fbc9e1995082b49f06234707d6ee"
+    },
+    {
+     "path": "teleport_everything_to_player.lua",
+     "size": 3150,
+     "sha256": "a1cf87ec6076fcb9aff41f7f5524f17e188279efc790cdcf5b75bb42f5d42fb5"
+    },
+    {
+     "path": "u_turn.lua",
+     "size": 1275,
+     "sha256": "6bbefbf23dae47151c0f178e427d8f50ad707cc4301189e20c56fce444571438"
+    }
+   ],
+   "effects": [
+    {
+     "name": "Big Ass Iguana",
+     "type": "long",
+     "category": "Animals",
+     "desc": "A big ass iguana shows up and follows you around."
+    },
+    {
+     "name": "Interior Crocodile Alligator",
+     "type": "instant",
+     "category": "Animals",
+     "desc": "A group of hungry swamp friends for you."
+    },
+    {
+     "name": "Jumpy Props",
+     "type": "short",
+     "category": "Props",
+     "desc": "Nearby props jump in place."
+    },
+    {
+     "name": "Kitty Kitty",
+     "type": "long",
+     "category": "Animals",
+     "desc": "You know that crazy old lady from The Simpsons? Thats you now."
+    },
+    {
+     "name": "Spammy Doors",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Every vehicle around keeps opening and slamming all its doors, hood and trunk."
+    },
+    {
+     "name": "Spinning Props",
+     "type": "short",
+     "category": "Props",
+     "desc": "Every object around you spins like a top."
+    },
+    {
+     "name": "Spinny Peds",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Everyone around you spins like a top."
+    },
+    {
+     "name": "Teleport Everything to Player",
+     "type": "instant",
+     "category": "Teleport",
+     "desc": "Every person, vehicle and prop nearby is brought to you."
+    },
+    {
+     "name": "U-Turn",
+     "type": "instant",
+     "category": "Player",
+     "desc": "You turn around. Your vehicle too, still going just as fast."
+    },
+    {
+     "name": "Fake U-Turn",
+     "type": "instant",
+     "category": "Player",
+     "desc": "Shows as U-Turn and turns you around, then a few seconds later turns you back."
+    }
+   ]
   }
  ]
 }

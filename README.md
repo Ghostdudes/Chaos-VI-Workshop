@@ -45,12 +45,7 @@ there's an update.
 
 - Lua and sounds only: up to 1 MB a `.lua` file, 10 MB a sound, and 50 MB and 256 files a pack. Chaos VI's Workshop
   page leaves out a pack over these limits.
-- Only use sounds you have the right to share (your own, or ones whose licence allows it): no sounds taken from games,
-  films or music.
-- Pack names and effect names must be unique across the workshop, and can't reuse Chaos VI's built-in effect names
-  (Chaos VI would refuse the clash). Test your pack in game first; ViceHook.log lists any effect Chaos VI refused.
-- Only submit work that's yours, or that you have permission to share. By submitting, you share your pack under this
-  repo's MIT license.
+
 
 ## For tools: index.json
 

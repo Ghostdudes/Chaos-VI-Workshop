@@ -1,0 +1,258 @@
+-- Only comments: what this pack holds. Most effects here are declared through small helpers, which the Workshop's
+-- index can't read, so they're written out once more for it.
+-- chaos.effect{name = "Задний ход", type = "short", category = "Vehicles", desc = "Все чужие машины несутся задом."}
+-- chaos.effect{name = "Всем стоять", type = "short", category = "Vehicles", desc = "Все машины встают намертво, твоя тоже."}
+-- chaos.effect{name = "Машины-волчки", type = "short", category = "Vehicles", desc = "Машины крутятся на месте."}
+-- chaos.effect{name = "Колёсами вверх", type = "instant", category = "Vehicles", desc = "Все машины вокруг переворачиваются на крышу."}
+-- chaos.effect{name = "Машины-невидимки", type = "short", category = "Vehicles", desc = "Чужие машины не видно, водители едут по воздуху."}
+-- chaos.effect{name = "Машины-призраки", type = "short", category = "Vehicles", desc = "Машины полупрозрачные."}
+-- chaos.effect{name = "Боковой ветер", type = "short", category = "Vehicles", desc = "Машины сносит вбок."}
+-- chaos.effect{name = "Свинарник на колёсах", type = "short", category = "Vehicles", desc = "Все машины в грязи по крышу."}
+-- chaos.effect{name = "Моторы при смерти", type = "instant", category = "Vehicles", desc = "Двигатели всех чужих машин еле живы и дымят."}
+-- chaos.effect{name = "Глохнут все", type = "short", category = "Vehicles", desc = "У всех чужих машин глохнет мотор."}
+-- chaos.effect{name = "Двери настежь", type = "instant", category = "Vehicles", desc = "У всех машин открываются все двери."}
+-- chaos.effect{name = "Машинная карусель", type = "short", category = "Vehicles", desc = "Машины кружат вокруг тебя."}
+-- chaos.effect{name = "Отталкиватель машин", type = "short", category = "Vehicles", desc = "Машины отлетают от тебя."}
+-- chaos.effect{name = "Машины-пузыри", type = "short", category = "Vehicles", desc = "Чужие машины всплывают в воздух."}
+-- chaos.effect{name = "Все на тебя смотрят фарами", type = "short", category = "Vehicles", desc = "Машины разворачиваются носом к тебе."}
+-- chaos.effect{name = "Пьяные водители", type = "short", category = "Vehicles", desc = "Чужие машины виляют."}
+-- chaos.effect{name = "Светомузыка", type = "short", category = "Vehicles", desc = "Фары всех машин мигают."}
+-- chaos.effect{name = "Тачка-кузнечик", type = "short", category = "Vehicles", desc = "Твоя машина всё время подпрыгивает."}
+-- chaos.effect{name = "Самолётный режим", type = "short", category = "Vehicles", desc = "Разгонись, и машина взлетает."}
+-- chaos.effect{name = "Пинок под бампер", type = "instant", category = "Vehicles", desc = "Твоя машина мгновенно получает +60 м/с."}
+-- chaos.effect{name = "Черепаший режим", type = "short", category = "Vehicles", desc = "Твоя машина не едет быстрее 20 км/ч."}
+-- chaos.effect{name = "Руки вверх", type = "short", category = "Peds", desc = "Все вокруг сдаются."}
+-- chaos.effect{name = "Всем присесть", type = "short", category = "Peds", desc = "Все вокруг в ужасе приседают."}
+-- chaos.effect{name = "Прыг-скок", type = "short", category = "Peds", desc = "Прохожие прыгают без остановки."}
+-- chaos.effect{name = "Паломники", type = "short", category = "Peds", desc = "Все идут к тебе."}
+-- chaos.effect{name = "Что уставились", type = "short", category = "Peds", desc = "Все поворачиваются и смотрят на тебя."}
+-- chaos.effect{name = "Скороходы", type = "short", category = "Peds", desc = "Прохожие двигаются втрое быстрее."}
+-- chaos.effect{name = "Сонное царство", type = "short", category = "Peds", desc = "Прохожие еле шевелятся."}
+-- chaos.effect{name = "Город призраков", type = "short", category = "Peds", desc = "Прохожие полупрозрачные."}
+-- chaos.effect{name = "Воздушные шарики", type = "short", category = "Peds", desc = "Прохожие улетают вверх."}
+-- chaos.effect{name = "Массовый обморок", type = "instant", category = "Peds", desc = "Все вокруг валятся с ног."}
+-- chaos.effect{name = "Пылесос для людей", type = "short", category = "Peds", desc = "Прохожих затягивает к тебе."}
+-- chaos.effect{name = "Силовое поле", type = "short", category = "Peds", desc = "Кто подошёл близко, тот отлетел."}
+-- chaos.effect{name = "Хоровод", type = "short", category = "Peds", desc = "Прохожих носит по кругу."}
+-- chaos.effect{name = "Великаны и гномы", type = "short", category = "Peds", desc = "Прохожие разного роста: кто огромный, кто крошечный."}
+-- chaos.effect{name = "Бездонный магазин", type = "short", category = "Player", desc = "Патроны не кончаются."}
+-- chaos.effect{name = "Икота", type = "short", category = "Player", desc = "Тебя всё время подбрасывает на месте."}
+-- chaos.effect{name = "Банановая кожура", type = "short", category = "Player", desc = "Ты постоянно падаешь."}
+-- chaos.effect{name = "Ты призрак", type = "short", category = "Player", desc = "Ты полупрозрачный."}
+-- chaos.effect{name = "Пружины вместо ног", type = "short", category = "Player", desc = "Тебя регулярно запускает в небо, приземление мягкое."}
+-- chaos.effect{name = "Вертушка", type = "short", category = "Player", desc = "Тебя крутит на месте."}
+-- chaos.effect{name = "Сухая гроза", type = "short", category = "World", desc = "Молнии сверкают без остановки."}
+-- chaos.effect{name = "Огненное кольцо", type = "instant", category = "World", desc = "Вокруг тебя вспыхивает круг огня."}
+-- chaos.effect{name = "Салют", type = "short", category = "World", desc = "Взрывы высоко над головой."}
+-- chaos.effect{name = "Взрывной хвост", type = "short", category = "World", desc = "Пока движешься, позади тебя взрывается."}
+-- chaos.effect{name = "Стоп-кадр", type = "short", category = "World", desc = "Люди и чужие машины замирают на месте."}
+-- chaos.effect{name = "Встряска", type = "instant", category = "World", desc = "Всё вокруг разом подпрыгивает."}
+-- chaos.effect{name = "Велосипедный фонтан", type = "instant", category = "World", desc = "Вокруг появляются восемь великов и разлетаются."}
+-- chaos.effect{name = "Кукурузное поле", type = "short", category = "World", desc = "Вокруг тебя вырастает кукуруза."}
+-- chaos.effect{name = "Туалетный дождь", type = "short", category = "World", desc = "С неба падают унитазы."}
+-- chaos.effect{name = "Кукурузный вулкан", type = "short", category = "World", desc = "Из тебя фонтаном бьёт кукуруза."}
+-- chaos.effect{name = "Тыквоголовые", type = "short", category = "Peds", desc = "У прохожих вместо головы тыква."}
+-- chaos.effect{name = "Великий переезд", type = "short", category = "Vehicles", desc = "Все везут на крыше диваны, кровати и пианино."}
+-- chaos.effect{name = "Унитаз судьбы", type = "short", category = "Player", desc = "Над тобой висит унитаз. Просто висит."}
+-- chaos.effect{name = "Белый медведь в отпуске", type = "short", category = "Animals", desc = "Полярный медведь прилетел во Флориду и ищет тебя."}
+-- chaos.effect{name = "Куриная мафия", type = "short", category = "Animals", desc = "Пятнадцать кур пришли поговорить."}
+-- chaos.effect{name = "Акулий торнадо", type = "short", category = "Animals", desc = "С неба падают акулы. Как в том самом кино."}
+-- chaos.effect{name = "НЛО забирает коров", type = "short", category = "Animals", desc = "Коровы медленно улетают в небо."}
+-- chaos.effect{name = "Футбол броненосцами", type = "short", category = "Animals", desc = "В тебя пинают броненосцев."}
+-- chaos.effect{name = "Рояль в кустах", type = "short", category = "World", desc = "Каждые три секунды рядом падает рояль."}
+-- chaos.effect{name = "Не моргай", type = "short", category = "World", desc = "Тебя окружают манекены. С каждым разом они ближе."}
+-- chaos.effect{name = "Банановый выхлоп", type = "short", category = "World", desc = "Позади тебя остаётся след из бананов."}
+-- chaos.effect{name = "Кегельбан", type = "short", category = "World", desc = "Впереди вырастают кегли, сзади летит шар."}
+-- chaos.effect{name = "Полоса препятствий", type = "short", category = "World", desc = "Перед тобой постоянно вырастают диваны и конусы."}
+-- chaos.effect{name = "Сигнализация у всех", type = "short", category = "Vehicles", desc = "Орёт каждая машина в квартале."}
+-- chaos.effect{name = "Море волнуется раз", type = "short", category = "Vehicles", desc = "Машины подпрыгивают волной, от тебя и дальше."}
+-- chaos.effect{name = "Вальс машин", type = "short", category = "Vehicles", desc = "Машины плавно вальсируют: влево, вправо, влево."}
+-- chaos.effect{name = "Лоурайдеры", type = "short", category = "Vehicles", desc = "Весь трафик прыгает на гидравлике."}
+-- chaos.effect{name = "Чехарда", type = "short", category = "Vehicles", desc = "Две случайные машины каждую секунду меняются местами."}
+-- chaos.effect{name = "Аварийка-дискотека", type = "short", category = "Vehicles", desc = "Поворотники мигают как попало."}
+-- chaos.effect{name = "Тормоза придумали трусы", type = "short", category = "Vehicles", desc = "Твоя машина не едет медленнее 90 км/ч."}
+-- chaos.effect{name = "Все паркуются боком", type = "short", category = "Vehicles", desc = "Машины ложатся на бок и так и едут."}
+-- chaos.effect{name = "Здрасьте!", type = "short", category = "Peds", desc = "Случайный прохожий возникает прямо перед носом."}
+-- chaos.effect{name = "Лёд под ногами", type = "short", category = "Peds", desc = "Прохожих несёт вперёд, как на катке."}
+-- chaos.effect{name = "Лифт в небо", type = "short", category = "Peds", desc = "Каждую секунду кто-нибудь внезапно уезжает наверх."}
+-- chaos.effect{name = "Дышащие люди", type = "short", category = "Peds", desc = "Прохожие надуваются и сдуваются."}
+-- chaos.effect{name = "Тише едешь", type = "short", category = "Peds", desc = "Замри и отомри: все застывают каждые три секунды."}
+-- chaos.effect{name = "Автограф-сессия", type = "short", category = "Peds", desc = "Ты знаменитость: толпа ходит за тобой по кругу."}
+-- chaos.effect{name = "Реактивный пердёж", type = "short", category = "Player", desc = "Время от времени тебя резко уносит вперёд."}
+-- chaos.effect{name = "Обратный отсчёт", type = "short", category = "Player", desc = "10, 9, 8... Что будет на нуле, не знает никто."}
+-- chaos.effect{name = "Наковальня судьбы", type = "short", category = "World", desc = "Как в мультике. Смотри вверх."}
+-- chaos.effect{name = "Кит падает", type = "short", category = "Animals", desc = "Кит и немного философии."}
+-- chaos.effect{name = "Нимб из пончиков", type = "short", category = "Player", desc = "Ты святой покровитель перекусов."}
+-- chaos.effect{name = "Корабль-призрак на привязи", type = "short", category = "World", desc = "Летучий Голландец взял тебя на буксир."}
+-- chaos.effect{name = "Очередь в туалет", type = "short", category = "Player", desc = "Унитазы идут за тобой. Они занимали."}
+-- chaos.effect{name = "Тостеры в атаке", type = "short", category = "World", desc = "Тостеры прыгают на тебя. Один с хлебом."}
+-- chaos.effect{name = "Крокодил с двумя мнениями", type = "short", category = "Animals", desc = "Двухголовый аллигатор. Головы спорят, кто первый."}
+-- chaos.effect{name = "Енотовидная налоговая", type = "short", category = "Animals", desc = "Еноты пришли проверить твои карманы."}
+-- chaos.effect{name = "Дельфины в асфальте", type = "short", category = "Animals", desc = "Асфальт жидкий, если ты дельфин."}
+-- chaos.effect{name = "Корова-маршрутка", type = "short", category = "Animals", desc = "Мимо проносятся коровы. Остановка по требованию."}
+-- chaos.effect{name = "Свинья в небе", type = "short", category = "Animals", desc = "Ты говорил(а): когда свиньи полетят."}
+-- chaos.effect{name = "Петух-будильник", type = "short", category = "Animals", desc = "Ку-ка-ре-ку. Встал. Ку-ка-ре-ку. Лёг."}
+-- chaos.effect{name = "Крабий трафик", type = "short", category = "Vehicles", desc = "Все едут боком."}
+-- chaos.effect{name = "Пять секунд назад", type = "short", category = "Vehicles", desc = "Все машины то едут, то передумали."}
+-- chaos.effect{name = "Ноль градусов по компасу", type = "short", category = "Vehicles", desc = "Все машины внезапно смотрят на север."}
+-- chaos.effect{name = "Светофор сломался", type = "short", category = "Vehicles", desc = "Красный. Зелёный. Красный. Зелёный."}
+-- chaos.effect{name = "Торнадо для бедных", type = "short", category = "Vehicles", desc = "Крутит всех, но невысоко."}
+-- chaos.effect{name = "Горячая картошка", type = "short", category = "Vehicles", desc = "Одна машина рядом хлопнет. Какая, не скажем."}
+-- chaos.effect{name = "Парковка на потолке", type = "short", category = "Vehicles", desc = "Машины висят над дорогой и ждут."}
+-- chaos.effect{name = "Почётный эскорт", type = "short", category = "Vehicles", desc = "Машины едут с тобой, как с президентом."}
+-- chaos.effect{name = "Такси из преисподней", type = "short", category = "Vehicles", desc = "Мимо проносятся бульдозеры. Без водителей. Без причины."}
+-- chaos.effect{name = "Руль из желе", type = "short", category = "Vehicles", desc = "Твоя машина виляет, как хвост."}
+-- chaos.effect{name = "Нос по ветру", type = "short", category = "Vehicles", desc = "Твоя машина каждые четыре секунды сама решает, куда ехать."}
+-- chaos.effect{name = "Паровозик из Ромашково", type = "short", category = "Vehicles", desc = "Все машины встают за тобой гуськом."}
+-- chaos.effect{name = "Домино", type = "short", category = "Peds", desc = "Прохожие падают по очереди, от ближних к дальним."}
+-- chaos.effect{name = "Кротовые норы", type = "short", category = "Peds", desc = "Прохожие проваливаются под землю по пояс и выскакивают."}
+-- chaos.effect{name = "Смена мест", type = "short", category = "Peds", desc = "Прохожие меняются местами, никто не удивлён."}
+-- chaos.effect{name = "Все в центр!", type = "short", category = "Peds", desc = "Дискотека. Мужчины приглашают. Все приглашены."}
+-- chaos.effect{name = "Фотограф города", type = "short", category = "Peds", desc = "Замерли! Улыбочку! Вспышка!"}
+-- chaos.effect{name = "Невидимый гопник", type = "short", category = "Peds", desc = "Кто-то толкает прохожих. Никого нет."}
+-- chaos.effect{name = "Конь ходит буквой Г", type = "short", category = "Player", desc = "Два вперёд, один вбок. Ты фигура."}
+-- chaos.effect{name = "Интернет тормозит", type = "short", category = "Player", desc = "Лаги. Но в жизни."}
+-- chaos.effect{name = "Ты батарейка", type = "short", category = "Player", desc = "Искришь и бьёшь током. Себя тоже."}
+-- chaos.effect{name = "Режим экономии", type = "short", category = "Time", desc = "У реальности садится аккумулятор."}
+-- chaos.effect{name = "Реальность не прогрузилась", type = "short", category = "World", desc = "Картинка меняется каждые три секунды. Ищем нормальную."}
+-- chaos.effect{name = "Лабиринт из дверей", type = "short", category = "World", desc = "Вокруг вырастают двери. Ни одна никуда не ведёт."}
+-- chaos.effect{name = "Пол это лава", type = "short", category = "World", desc = "Стоишь на месте, значит, подпрыгиваешь."}
+-- chaos.effect{name = "Дедопад", type = "short", category = "World", desc = "С неба падают Деды Морозы. Борода вперёд."}
+-- chaos.effect{name = "Ты теперь Дед", type = "short", category = "Player", desc = "Ты Дед Мороз. Обратной дороги нет."}
+-- chaos.effect{name = "Доставка с неба", type = "short", category = "World", desc = "Сани с оленями кружат над тобой и бомбят подарками."}
+-- chaos.effect{name = "Дед Мороз следит", type = "short", category = "World", desc = "Куда ни повернись, перед тобой Дед Мороз."}
+-- chaos.effect{name = "Селёдка под шубой", type = "short", category = "World", desc = "Сначала падает селёдка. Потом шуба."}
+-- chaos.effect{name = "Подарок с сюрпризом", type = "short", category = "World", desc = "Падают коробки. Некоторые хлопают."}
+-- chaos.effect{name = "Приход в 23:59", type = "short", category = "Player", desc = "Держись за асфальт. Он тоже держится за тебя."}
+-- chaos.effect{name = "Лежу в канале", type = "short", category = "Player", desc = "Ноги всё. Рядом плавают карпы и сочувствуют."}
+-- chaos.effect{name = "Планеты поздравляют", type = "short", category = "Player", desc = "Сатурн желает здоровья, Марс передаёт привет."}
+-- chaos.effect{name = "Белочка пришла", type = "short", category = "Animals", desc = "Та самая. С подругами."}
+-- chaos.effect{name = "Время обожралось", type = "short", category = "Time", desc = "Часы идут куда хотят, минуты липкие."}
+-- chaos.effect{name = "Олени уволились", type = "short", category = "Animals", desc = "Настоящие олени уходят в небо по спирали."}
+-- chaos.effect{name = "Медведь с гитарой", type = "short", category = "Animals", desc = "Белый медведь поёт. Слов не разобрать."}
+-- chaos.effect{name = "Корпоратив", type = "short", category = "Peds", desc = "Весь город уже отметил."}
+-- chaos.effect{name = "Люди-петарды", type = "short", category = "Peds", desc = "Прохожие взлетают и хлопают в небе."}
+-- chaos.effect{name = "Ёлочка, гори", type = "short", category = "World", desc = "Все водят хоровод вокруг ёлки. Ёлка выросла там, где ты стоял."}
+-- chaos.effect{name = "Куранты", type = "short", category = "World", desc = "БОМ. БОМ. БОМ. С каждым ударом подпрыгивает весь город."}
+-- chaos.effect{name = "Новый год каждые три секунды", type = "short", category = "Time", desc = "2027, 2028, 2029... Ты стареешь."}
+-- chaos.effect{name = "Обращение телевизора", type = "short", category = "World", desc = "Телевизоры собрались вокруг и хотят сказать важное."}
+-- chaos.effect{name = "Город-гирлянда", type = "short", category = "Vehicles", desc = "Машины переливаются, как дешёвая гирлянда."}
+-- chaos.effect{name = "С лёгким паром!", type = "short", category = "Player", desc = "Ты в ванне. Едешь в ванне. Возможно, не в том городе."}
+-- chaos.effect{name = "Ковёр со стены", type = "short", category = "Player", desc = "Бабушкин ковёр ожил и несёт тебя вверх рывками."}
+-- chaos.effect{name = "Первое января", type = "short", category = "Peds", desc = "Все лежат. Ничего не хочется. Время еле ползёт."}
+-- chaos.effect{name = "31 декабря навсегда", type = "short", category = "Time", desc = "До полуночи одна минута. Она никогда не кончится."}
+-- chaos.effect{name = "Загадай желание", type = "short", category = "Player", desc = "Стой, чтобы получить здоровье. Едь, чтобы получить скорость. Гуднёшь, получишь небо. Исполняют дословно."}
+-- chaos.effect{name = "С первого января я не...", type = "short", category = "Player", desc = "Ты дал(а) обещание. Нарушишь, и совесть ударит первой."}
+-- chaos.effect{name = "Тайный Санта подарил твою машину", type = "short", category = "Vehicles", desc = "Прохожий получил ключи. Ты теперь пассажир."}
+-- chaos.effect{name = "Гирлянду замкнуло", type = "short", category = "Vehicles", desc = "Искра скачет с машины на машину. Рано или поздно доскачет до тебя."}
+-- chaos.effect{name = "Живая ёлка", type = "short", category = "Peds", desc = "Ёлку не купили, поэтому прохожие стали ёлкой. Она крутится и мигает."}
+-- chaos.effect{name = "Гололёд, коммунальщики спят", type = "short", category = "Vehicles", desc = "Снега нет, а лёд есть. Машины едут туда, куда ехали, а не куда рулят."}
+-- chaos.effect{name = "Кто из вас Дед Мороз?", type = "short", category = "Peds", desc = "Он среди прохожих, без бороды. Рядом с ним слышно «хо-хо». Остальные обижаются."}
+-- chaos.effect{name = "Битва невидимыми снежками", type = "short", category = "Peds", desc = "Прохожие кидаются в тебя светящимися снежками. Уворачивайся. Удар или гудок бросает в ответ."}
+-- chaos.effect{name = "Адвент-календарь", type = "short", category = "World", desc = "Каждое окошко сильнее предыдущего. До двадцать пятого лучше не доживать."}
+-- chaos.effect{name = "Год за минуту", type = "short", category = "Time", desc = "Двенадцать месяцев подряд, у каждого свои странности."}
+-- chaos.effect{name = "Ещё одна ложечка", type = "short", category = "Player", desc = "Ты объелся(ась). Быстро не получается, зато отрыжка сносит людей."}
+-- chaos.effect{name = "Массовая рассылка", type = "short", category = "Player", desc = "Тебя поздравляют все контакты сразу. Телефон греется."}
+-- chaos.effect{name = "Ирония судьбы, или С лёгким газом", type = "short", category = "Vehicles", desc = "Все машины одинаковые. Каждые восемь секунд ты сидишь не в своей."}
+-- chaos.effect{name = "Пробка девять баллов", type = "short", category = "Vehicles", desc = "31 декабря, шесть вечера. Все встали, вышли и ругаются."}
+-- chaos.effect{name = "Кредит на подарки", type = "short", category = "Vehicles", desc = "Коллекторы забирают твою машину по частям."}
+-- chaos.effect{name = "Тост!", type = "short", category = "Player", desc = "Отказываться нельзя. С каждым тостом мир всё мягче."}
+-- chaos.effect{name = "Ты фейерверк", type = "short", category = "Player", desc = "Фитиль горит пять секунд. Салют виден всем, особенно тебе."}
+-- chaos.effect{name = "Падающая звезда", type = "short", category = "World", desc = "Звезда падает рядом. Успей под неё, и повезёт. Не успеешь, повезёт асфальту."}
+-- chaos.effect{name = "Минус сорок", type = "short", category = "Player", desc = "Ты мёрзнешь. Грейся о людей, машины или движение, иначе станешь сосулькой."}
+-- chaos.effect{name = "Список хороших и плохих", type = "short", category = "Player", desc = "Двадцать секунд за тобой записывают всё. Потом зачитают."}
+-- chaos.effect{name = "Караоке на морозе", type = "short", category = "Player", desc = "Жми гудок или прыжок точно на вспышку. Попал, толпа ликует. Мимо, толпа помнит."}
+-- chaos.effect{name = "Гадание на Святки", type = "short", category = "World", desc = "Предсказания сбываются через пять секунд. Все до одного."}
+-- chaos.effect{name = "Дети на заднем сиденье", type = "short", category = "Vehicles", desc = "Они едут к бабушке и нажимают всё, что нажимается."}
+-- chaos.effect{name = "GTA 1997", type = "short", category = "Player", desc = "Вид сверху, как в самой первой части. Удачи с поворотами."}
+-- chaos.effect{name = "Ты под наблюдением", type = "short", category = "Player", desc = "Тебя видно только через уличные камеры. Они переключаются, когда ты уходишь."}
+-- chaos.effect{name = "Режиссёр под веществами", type = "short", category = "Player", desc = "Каждые две секунды новый гениальный ракурс."}
+-- chaos.effect{name = "Глазами прохожего", type = "short", category = "Player", desc = "Ты видишь себя чужими глазами. Чужие глаза всё время меняются."}
+-- chaos.effect{name = "Головокружение", type = "short", category = "Player", desc = "Камера уезжает, а ты остаёшься того же размера. Хичкок был бы доволен."}
+-- chaos.effect{name = "Лицом к лицу", type = "short", category = "Player", desc = "Камера смотрит на тебя спереди. Что впереди, узнаешь в момент удара."}
+-- chaos.effect{name = "Платформер", type = "short", category = "Player", desc = "Вид строго сбоку. Осталось найти грибы и принцессу."}
+-- chaos.effect{name = "Австралия", type = "short", category = "Player", desc = "Мир перевернулся вверх ногами. Ты нет."}
+-- chaos.effect{name = "Перемотка", type = "short", category = "Time", desc = "Каждые девять секунд плёнку заедает, и тебя отматывает назад."}
+-- chaos.effect{name = "День сурка", type = "short", category = "Time", desc = "Каждые пятнадцать секунд всё возвращается на свои места: ты, машины, прохожие."}
+-- chaos.effect{name = "Сутки от колёс", type = "short", category = "Time", desc = "Время идёт, только пока ты движешься. Сто метров это два часа."}
+-- chaos.effect{name = "Теория относительности", type = "short", category = "Time", desc = "Чем быстрее ты едешь, тем медленнее время. Эйнштейн подписал."}
+-- chaos.effect{name = "Слишком дорогой боевик", type = "short", category = "Time", desc = "Любое столкновение показывают в замедлении. Бюджет не резиновый."}
+-- chaos.effect{name = "Раз, два, три, замри", type = "short", category = "Player", desc = "На «замри» не двигайся. Кто шевельнулся, тот улетел."}
+-- chaos.effect{name = "Автобус из фильма «Скорость»", type = "short", category = "Vehicles", desc = "Едешь медленнее 50 км/ч, бомба тикает. Дотикает, значит, дотикает."}
+-- chaos.effect{name = "Горячо-холодно", type = "short", category = "World", desc = "Где-то рядом закопан клад. Иди на подсказки."}
+-- chaos.effect{name = "Срочная доставка", type = "short", category = "World", desc = "Успей к синему столбу света за 35 секунд. Начальник нервный."}
+-- chaos.effect{name = "Командир сказал", type = "short", category = "Player", desc = "Выполняй приказы. Если командир не говорил, не выполняй."}
+-- chaos.effect{name = "Налево нельзя", type = "short", category = "Player", desc = "В этом городе запрещены левые повороты. Совсем."}
+-- chaos.effect{name = "Сумо", type = "short", category = "Vehicles", desc = "Ты на ринге. Машины хотят тебя вытолкнуть, ринг не хочет тебя отпускать."}
+-- chaos.effect{name = "Салочки", type = "short", category = "Peds", desc = "Красный прохожий водит. Осалит тебя, и водить будешь ты."}
+-- chaos.effect{name = "Казино «Последний носок»", type = "short", category = "Player", desc = "Каждые восемь секунд крутится рулетка. Ставка это ты."}
+-- chaos.effect{name = "Суд прохожих", type = "short", category = "Peds", desc = "Присяжные с улицы решают, виновен ли ты. В чём, неважно."}
+-- chaos.effect{name = "Честный гаишник", type = "short", category = "Vehicles", desc = "Едешь быстрее 80, получаешь звезду. Едешь аккуратно, звёзды снимают."}
+-- chaos.effect{name = "Золотая курица", type = "short", category = "Animals", desc = "Поймай её, и всё станет хорошо. Она против."}
+-- chaos.effect{name = "Уличные гонки", type = "short", category = "Vehicles", desc = "Соседние машины рванули к финишу. Обгони их до жёлтого столба."}
+-- chaos.effect{name = "Гудок-катапульта", type = "short", category = "Vehicles", desc = "Посигналь, и машина впереди улетит. Наконец-то гудок работает."}
+-- chaos.effect{name = "Джедай за рулём", type = "short", category = "Vehicles", desc = "Машина впереди парит перед тобой. Гудок или выстрел бросает её вперёд."}
+-- chaos.effect{name = "Отдача как у танка", type = "short", category = "Player", desc = "Каждый выстрел отбрасывает тебя назад. Стреляй вниз по жизни."}
+-- chaos.effect{name = "Обмен телами на расстоянии", type = "short", category = "Player", desc = "Выстрелил или прицелился кулаком, и ты уже на месте того, кто впереди. А он на твоём."}
+-- chaos.effect{name = "Прикосновение Мидаса", type = "short", category = "Player", desc = "Всё, чего ты коснёшься, застывает золотом. Не трогай бутерброд."}
+-- chaos.effect{name = "Реактивный ранец без ранца", type = "short", category = "Player", desc = "Держи прыжок (в машине ручник), и летишь вверх. Топлива на три секунды."}
+-- chaos.effect{name = "Прицеп по принуждению", type = "short", category = "Vehicles", desc = "Ближайшая машина привязана к тебе невидимым тросом. Водитель возмущён."}
+-- chaos.effect{name = "Порталы", type = "short", category = "World", desc = "Синий и оранжевый. Войдёшь в один, вылетишь из другого."}
+-- chaos.effect{name = "Кочующая душа", type = "short", category = "Player", desc = "Каждые шесть секунд тебя перебрасывает на место случайного прохожего."}
+-- chaos.effect{name = "Педали перепутаны", type = "short", category = "Vehicles", desc = "Газ это тормоз, тормоз это газ. Права купил(а)?"}
+-- chaos.effect{name = "Офисный зомби-вирус", type = "short", category = "Peds", desc = "Один прохожий заразился понедельником. Он передаётся касанием."}
+-- chaos.effect{name = "Флешмоб имени тебя", type = "short", category = "Peds", desc = "Прохожие повторяют каждое твоё движение: поворот, бег, прыжок."}
+-- chaos.effect{name = "Не отворачивайся", type = "short", category = "Peds", desc = "Пока ты смотришь на прохожих, они стоят. Когда не смотришь, они уже ближе."}
+-- chaos.effect{name = "Личная армия из маршрутки", type = "short", category = "Peds", desc = "Пятеро прохожих решили, что ты их командир, и вооружились."}
+-- chaos.effect{name = "Все арестовывают всех", type = "short", category = "Peds", desc = "Каждый прохожий внезапно полицейский. Арестовано будет всё."}
+-- chaos.effect{name = "Синие против красных", type = "short", category = "Peds", desc = "Улица поделилась на две команды и дерётся. За что, никто не помнит."}
+-- chaos.effect{name = "Пересадка", type = "short", category = "Vehicles", desc = "Водители каждые семь секунд меняются машинами. Своей больше нет ни у кого."}
+-- chaos.effect{name = "Щелчок", type = "short", category = "World", desc = "Половина всего исчезает. Потом выясняется, что по ошибке."}
+-- chaos.effect{name = "Попутчик из ниоткуда", type = "short", category = "Peds", desc = "Прохожий садится к тебе в машину и рассказывает про жизнь."}
+-- chaos.effect{name = "Город слушается твоей педали", type = "short", category = "Vehicles", desc = "Весь трафик едет ровно с твоей скоростью. Встал ты, встали все."}
+-- chaos.effect{name = "Город накренился", type = "short", category = "World", desc = "Планету наклонили. Всё медленно сползает в одну сторону, потом в другую."}
+-- chaos.effect{name = "Автопилот с дипломом клоуна", type = "short", category = "Vehicles", desc = "Ты больше не водитель. Машина едет сама, пешком ноги идут сами."}
+-- chaos.effect{name = "Самый невезучий водитель", type = "short", category = "Vehicles", desc = "Весь город гонится за одной случайной машиной. На этот раз не за твоей."}
+-- chaos.effect{name = "Погода у тебя под капотом", type = "short", category = "Weather", desc = "Гонишь, и начинается буря. Сбавляешь, и солнце."}
+-- chaos.effect{name = "НЛО выбрало тебя", type = "short", category = "World", desc = "Луч. Подъём. Осмотр. Возврат не туда."}
+-- chaos.effect{name = "Забыли заплатить за свет", type = "short", category = "World", desc = "Полночь, фонари погасли. Светишься только ты."}
+-- chaos.effect{name = "Чёрная дыра на прогулке", type = "short", category = "World", desc = "Маленькая чёрная дыра бродит рядом, всех засасывает, а потом чихает."}
+-- chaos.effect{name = "На резинке", type = "short", category = "Player", desc = "Тебя привязали к этому месту. Отойти можно, но ненадолго."}
+-- chaos.effect{name = "Погоня от себя", type = "short", category = "Player", desc = "Твоя тень бежит по твоим следам с опозданием в четыре секунды. Не дай ей догнать."}
+-- chaos.effect{name = "Ты в RPG", type = "short", category = "Player", desc = "За всё дают опыт. С новым уровнем весь город чувствует твою ауру."}
+-- chaos.effect{name = "Мама на пассажирском", type = "short", category = "Vehicles", desc = "Мама видит спидометр. Мама умеет дёргать ручник."}
+-- chaos.effect{name = "Навигатор ненавидит тебя", type = "short", category = "Vehicles", desc = "Он ведёт тебя. Он помнит, что ты сделал(а) прошлым летом."}
+-- chaos.effect{name = "Весь город передумал", type = "instant", category = "Vehicles", desc = "Все машины разом разворачиваются и едут обратно с той же скоростью."}
+-- chaos.effect{name = "Залез куда-то", type = "instant", category = "Player", desc = "Ты на самой высокой крыше поблизости. Как слезать, думай сам(а)."}
+-- chaos.effect{name = "Башня из машин", type = "instant", category = "Vehicles", desc = "Ближайшие машины складываются в башню прямо перед тобой."}
+-- chaos.effect{name = "Стоп-кран", type = "instant", category = "Vehicles", desc = "Машина останавливается. Ты нет."}
+-- chaos.effect{name = "Групповое фото", type = "instant", category = "Peds", desc = "Прохожие выстроились перед тобой в ряд. Скажи «сыр»."}
+-- chaos.effect{name = "Тебя заблокировали", type = "instant", category = "Vehicles", desc = "Машины припарковались вокруг тебя носом внутрь. Вежливо."}
+-- chaos.effect{name = "Водители на крышах", type = "instant", category = "Vehicles", desc = "Все водители сидят на крышах. Машины об этом не знают."}
+-- chaos.effect{name = "Пространство съёжилось", type = "instant", category = "World", desc = "Всё вокруг стало вдвое ближе к тебе."}
+-- chaos.effect{name = "Сдвиг по фазе", type = "instant", category = "World", desc = "Весь мир подвинули на шесть метров вправо. Тебя забыли."}
+-- chaos.effect{name = "Это был сон", type = "instant", category = "Time", desc = "Тебя уносит в небо, ты просыпаешься там же. Или ещё нет?"}
+-- chaos.effect{name = "МИССИЯ ПРОВАЛЕНА", type = "instant", category = "Player", desc = "Что за миссия, никто не объяснил."}
+-- chaos.effect{name = "Розыгрыш от полиции", type = "instant", category = "Player", desc = "Пять звёзд! Через четыре секунды признаются, что пошутили. Обычно."}
+-- chaos.effect{name = "Избранный", type = "instant", category = "Peds", desc = "Один прохожий избран. Небо ждёт именно его."}
+-- chaos.effect{name = "Сколько лет, сколько зим", type = "instant", category = "Peds", desc = "Старый знакомый возник вплотную. Имени ты не помнишь."}
+-- chaos.effect{name = "СЮРПРИЗ!", type = "instant", category = "Peds", desc = "За твоей спиной десять человек, и все кричат."}
+-- chaos.effect{name = "Угон века", type = "instant", category = "Vehicles", desc = "Случайный прохожий уже за рулём твоей машины. Ты уже нет."}
+-- chaos.effect{name = "Потеряны ключи", type = "instant", category = "Vehicles", desc = "Ты снаружи, машина закрыта, ключи внутри. Классика."}
+-- chaos.effect{name = "Орёл или решка", type = "instant", category = "Player", desc = "Монетка решит, здоров(а) ты или почти нет."}
+-- chaos.effect{name = "Техосмотр", type = "instant", category = "Vehicles", desc = "Инспектор посмотрел на машину. Либо как новая, либо как была у него."}
+-- chaos.effect{name = "Проветривание", type = "instant", category = "Vehicles", desc = "У всех машин разом вылетели стёкла. Свежо."}
+-- chaos.effect{name = "Молния знает твой адрес", type = "instant", category = "Weather", desc = "Один разряд. Лично в руки."}
+-- chaos.effect{name = "Круги на асфальте", type = "instant", category = "World", desc = "В асфальт уронили что-то большое. Волна пошла от тебя наружу."}
+-- chaos.effect{name = "Рояль. Один. Лично тебе", type = "instant", category = "World", desc = "Две секунды тени, потом музыка."}
+-- chaos.effect{name = "Корова на капоте", type = "instant", category = "Animals", desc = "Она просто решила прилечь. Объезжай."}
+-- chaos.effect{name = "Автобус подан", type = "instant", category = "Vehicles", desc = "Приехал. Сверху. Проезд оплачен."}
+-- chaos.effect{name = "Человек-ядро, но машина", type = "instant", category = "Vehicles", desc = "Ближайшая машина выстреливает за горизонт."}
+-- chaos.effect{name = "Трамплин, которого нет", type = "instant", category = "Vehicles", desc = "Ты нашёл(а) его колёсами."}
+-- chaos.effect{name = "Не в ту сторону", type = "instant", category = "Vehicles", desc = "Твоя машина мгновенно едет назад с той же скоростью."}
+-- chaos.effect{name = "Часовой пояс сломался", type = "instant", category = "Time", desc = "Который час? Правильный ответ: да."}
+-- chaos.effect{name = "Ложись!", type = "instant", category = "Peds", desc = "Кто-то крикнул «ложись», и все поверили."}
+-- chaos.effect{name = "Экстренное торможение планеты", type = "instant", category = "World", desc = "Земля остановилась на секунду. Все, кто не пристёгнут, поехали дальше."}
+-- chaos.effect{name = "Идеальная парковка", type = "instant", category = "Vehicles", desc = "Машины вокруг мгновенно припарковались ровным рядом. Перфекционисты плачут от счастья."}
+-- chaos.effect{name = "Тебя подменили", type = "instant", category = "Player", desc = "Ты и ближайший водитель поменялись жизнями. Его жизнь сейчас едет."}
+-- chaos.effect{name = "Дружеский хлопок по спине", type = "instant", category = "Player", desc = "От кого-то очень сильного. Он соскучился."}

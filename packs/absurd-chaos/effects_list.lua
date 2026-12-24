@@ -1,0 +1,258 @@
+-- Only comments: what this pack holds. Most effects here are declared through small helpers, which the Workshop's
+-- index can't read, so they're written out once more for it.
+-- chaos.effect{name = "Reverse Gear", type = "short", category = "Vehicles", desc = "Everyone else's cars tear along backwards."}
+-- chaos.effect{name = "Nobody Move", type = "short", category = "Vehicles", desc = "Every car stops dead, yours included."}
+-- chaos.effect{name = "Spinning Tops", type = "short", category = "Vehicles", desc = "Cars spin on the spot."}
+-- chaos.effect{name = "Wheels Up", type = "instant", category = "Vehicles", desc = "Every car nearby flips onto its roof."}
+-- chaos.effect{name = "Invisible Cars", type = "short", category = "Vehicles", desc = "Everyone else's cars vanish. The drivers ride on air."}
+-- chaos.effect{name = "Ghost Cars", type = "short", category = "Vehicles", desc = "Cars turn see-through."}
+-- chaos.effect{name = "Crosswind", type = "short", category = "Vehicles", desc = "Cars get blown sideways."}
+-- chaos.effect{name = "Pigsty on Wheels", type = "short", category = "Vehicles", desc = "Every car is caked in mud up to the roof."}
+-- chaos.effect{name = "Engines on Life Support", type = "instant", category = "Vehicles", desc = "Everyone else's engines are barely alive and smoking."}
+-- chaos.effect{name = "Everybody Stalls", type = "short", category = "Vehicles", desc = "Everyone else's engine cuts out."}
+-- chaos.effect{name = "Open House", type = "instant", category = "Vehicles", desc = "Every door on every car swings open."}
+-- chaos.effect{name = "Car Carousel", type = "short", category = "Vehicles", desc = "Cars circle around you."}
+-- chaos.effect{name = "Car Repellent", type = "short", category = "Vehicles", desc = "Cars fly away from you."}
+-- chaos.effect{name = "Bubble Cars", type = "short", category = "Vehicles", desc = "Everyone else's cars float up into the air."}
+-- chaos.effect{name = "In the Headlights", type = "short", category = "Vehicles", desc = "Cars turn their noses to face you."}
+-- chaos.effect{name = "Drunk Drivers", type = "short", category = "Vehicles", desc = "Everyone else's cars weave about."}
+-- chaos.effect{name = "Light Show", type = "short", category = "Vehicles", desc = "Every car flashes its headlights."}
+-- chaos.effect{name = "Grasshopper Car", type = "short", category = "Vehicles", desc = "Your car keeps hopping."}
+-- chaos.effect{name = "Airplane Mode", type = "short", category = "Vehicles", desc = "Pick up some speed and your car takes off."}
+-- chaos.effect{name = "Kick in the Bumper", type = "instant", category = "Vehicles", desc = "Your car instantly gains 60 m/s."}
+-- chaos.effect{name = "Turtle Mode", type = "short", category = "Vehicles", desc = "Your car won't go faster than 20 km/h."}
+-- chaos.effect{name = "Hands Up", type = "short", category = "Peds", desc = "Everyone around you surrenders."}
+-- chaos.effect{name = "Everybody Get Down", type = "short", category = "Peds", desc = "Everyone nearby ducks in terror."}
+-- chaos.effect{name = "Hop Hop Hop", type = "short", category = "Peds", desc = "Pedestrians won't stop jumping."}
+-- chaos.effect{name = "Pilgrims", type = "short", category = "Peds", desc = "Everyone walks to you."}
+-- chaos.effect{name = "What Are You Looking At", type = "short", category = "Peds", desc = "Everyone turns and stares at you."}
+-- chaos.effect{name = "Speedwalkers", type = "short", category = "Peds", desc = "Pedestrians move three times faster."}
+-- chaos.effect{name = "Sleepy Kingdom", type = "short", category = "Peds", desc = "Pedestrians can barely move."}
+-- chaos.effect{name = "Ghost Town", type = "short", category = "Peds", desc = "Pedestrians turn see-through."}
+-- chaos.effect{name = "Party Balloons", type = "short", category = "Peds", desc = "Pedestrians float away."}
+-- chaos.effect{name = "Mass Fainting", type = "instant", category = "Peds", desc = "Everyone around you drops."}
+-- chaos.effect{name = "People Vacuum", type = "short", category = "Peds", desc = "Pedestrians get sucked towards you."}
+-- chaos.effect{name = "Force Field", type = "short", category = "Peds", desc = "Whoever comes close goes flying."}
+-- chaos.effect{name = "Ring Dance", type = "short", category = "Peds", desc = "Pedestrians get swept round in a circle."}
+-- chaos.effect{name = "Giants and Gnomes", type = "short", category = "Peds", desc = "Pedestrians come in every size: some huge, some tiny."}
+-- chaos.effect{name = "Bottomless Magazine", type = "short", category = "Player", desc = "You never run out of ammo."}
+-- chaos.effect{name = "Hiccups", type = "short", category = "Player", desc = "You keep getting bounced on the spot."}
+-- chaos.effect{name = "Banana Peel", type = "short", category = "Player", desc = "You keep falling over."}
+-- chaos.effect{name = "You're a Ghost", type = "short", category = "Player", desc = "You turn see-through."}
+-- chaos.effect{name = "Springs for Legs", type = "short", category = "Player", desc = "You keep getting launched into the sky. Soft landings included."}
+-- chaos.effect{name = "Whirligig", type = "short", category = "Player", desc = "You spin on the spot."}
+-- chaos.effect{name = "Dry Thunderstorm", type = "short", category = "World", desc = "Lightning flashes nonstop."}
+-- chaos.effect{name = "Ring of Fire", type = "instant", category = "World", desc = "A circle of fire flares up around you."}
+-- chaos.effect{name = "Fireworks", type = "short", category = "World", desc = "Explosions high overhead."}
+-- chaos.effect{name = "Explosive Tail", type = "short", category = "World", desc = "While you move, things blow up behind you."}
+-- chaos.effect{name = "Freeze Frame", type = "short", category = "World", desc = "People and other cars freeze in place."}
+-- chaos.effect{name = "Shake-Up", type = "instant", category = "World", desc = "Everything around you jumps at once."}
+-- chaos.effect{name = "Bicycle Fountain", type = "instant", category = "World", desc = "Eight bikes appear around you and fly apart."}
+-- chaos.effect{name = "Corn Field", type = "short", category = "World", desc = "Corn grows up around you."}
+-- chaos.effect{name = "Toilet Rain", type = "short", category = "World", desc = "Toilets fall from the sky."}
+-- chaos.effect{name = "Corn Volcano", type = "short", category = "World", desc = "You erupt with corn."}
+-- chaos.effect{name = "Pumpkin Heads", type = "short", category = "Peds", desc = "Pedestrians have pumpkins for heads."}
+-- chaos.effect{name = "The Great Move", type = "short", category = "Vehicles", desc = "Everyone's hauling sofas, beds and pianos on the roof."}
+-- chaos.effect{name = "Toilet of Destiny", type = "short", category = "Player", desc = "A toilet hangs above you. It just hangs there."}
+-- chaos.effect{name = "Polar Bear on Vacation", type = "short", category = "Animals", desc = "A polar bear flew to Florida and is looking for you."}
+-- chaos.effect{name = "Chicken Mafia", type = "short", category = "Animals", desc = "Fifteen chickens came to have a word."}
+-- chaos.effect{name = "Shark Tornado", type = "short", category = "Animals", desc = "Sharks fall from the sky. Yes, like in that movie."}
+-- chaos.effect{name = "UFO Takes the Cows", type = "short", category = "Animals", desc = "Cows slowly drift off into the sky."}
+-- chaos.effect{name = "Armadillo Football", type = "short", category = "Animals", desc = "Someone's kicking armadillos at you."}
+-- chaos.effect{name = "Piano in the Bushes", type = "short", category = "World", desc = "Every three seconds a piano lands nearby."}
+-- chaos.effect{name = "Don't Blink", type = "short", category = "World", desc = "Mannequins surround you. They're closer every time."}
+-- chaos.effect{name = "Banana Exhaust", type = "short", category = "World", desc = "You leave a trail of bananas behind you."}
+-- chaos.effect{name = "Bowling Alley", type = "short", category = "World", desc = "Pins pop up ahead, a ball rolls up behind."}
+-- chaos.effect{name = "Obstacle Course", type = "short", category = "World", desc = "Sofas and traffic cones keep popping up in front of you."}
+-- chaos.effect{name = "Every Alarm in Town", type = "short", category = "Vehicles", desc = "Every car on the block is wailing."}
+-- chaos.effect{name = "Car Wave", type = "short", category = "Vehicles", desc = "Cars bounce in a wave that rolls out from you."}
+-- chaos.effect{name = "Car Waltz", type = "short", category = "Vehicles", desc = "Cars waltz gently: left, right, left."}
+-- chaos.effect{name = "Lowriders", type = "short", category = "Vehicles", desc = "All the traffic bounces on hydraulics."}
+-- chaos.effect{name = "Leapfrog", type = "short", category = "Vehicles", desc = "Every second two random cars swap places."}
+-- chaos.effect{name = "Hazard Light Disco", type = "short", category = "Vehicles", desc = "Turn signals blink any way they like."}
+-- chaos.effect{name = "Brakes Are for Cowards", type = "short", category = "Vehicles", desc = "Your car won't go slower than 90 km/h."}
+-- chaos.effect{name = "Sideways Parking", type = "short", category = "Vehicles", desc = "Cars lie down on their side and just keep driving."}
+-- chaos.effect{name = "Well, Hello!", type = "short", category = "Peds", desc = "A random pedestrian appears right in your face."}
+-- chaos.effect{name = "Ice Underfoot", type = "short", category = "Peds", desc = "Pedestrians slide forward like on a rink."}
+-- chaos.effect{name = "Elevator to the Sky", type = "short", category = "Peds", desc = "Every second somebody suddenly goes up."}
+-- chaos.effect{name = "Breathing People", type = "short", category = "Peds", desc = "Pedestrians inflate and deflate."}
+-- chaos.effect{name = "Stop and Go", type = "short", category = "Peds", desc = "Freeze and unfreeze: everyone stops every three seconds."}
+-- chaos.effect{name = "Autograph Session", type = "short", category = "Peds", desc = "You're a celebrity: a crowd follows you around."}
+-- chaos.effect{name = "Jet-Powered Fart", type = "short", category = "Player", desc = "Every now and then you're violently propelled forward."}
+-- chaos.effect{name = "Countdown", type = "short", category = "Player", desc = "10, 9, 8... Nobody knows what happens at zero."}
+-- chaos.effect{name = "Anvil of Fate", type = "short", category = "World", desc = "Just like in the cartoons. Look up."}
+-- chaos.effect{name = "Falling Whale", type = "short", category = "Animals", desc = "A whale and a little philosophy."}
+-- chaos.effect{name = "Donut Halo", type = "short", category = "Player", desc = "You're the patron saint of snacks."}
+-- chaos.effect{name = "Ghost Ship on a Leash", type = "short", category = "World", desc = "The Flying Dutchman has you in tow."}
+-- chaos.effect{name = "Line for the Toilet", type = "short", category = "Player", desc = "Toilets follow you. They were here first."}
+-- chaos.effect{name = "Toaster Attack", type = "short", category = "World", desc = "Toasters jump at you. One has bread in it."}
+-- chaos.effect{name = "Crocodile of Two Minds", type = "short", category = "Animals", desc = "A two-headed alligator. The heads argue over who goes first."}
+-- chaos.effect{name = "Raccoon Tax Office", type = "short", category = "Animals", desc = "Raccoons came to audit your pockets."}
+-- chaos.effect{name = "Dolphins in the Asphalt", type = "short", category = "Animals", desc = "Asphalt is liquid if you're a dolphin."}
+-- chaos.effect{name = "Cow Express", type = "short", category = "Animals", desc = "Cows whoosh past. Stops on request."}
+-- chaos.effect{name = "Pig in the Sky", type = "short", category = "Animals", desc = "You did say: when pigs fly."}
+-- chaos.effect{name = "Rooster Alarm Clock", type = "short", category = "Animals", desc = "Cock-a-doodle-doo. Up. Cock-a-doodle-doo. Down."}
+-- chaos.effect{name = "Crab Traffic", type = "short", category = "Vehicles", desc = "Everyone drives sideways."}
+-- chaos.effect{name = "Five Seconds Ago", type = "short", category = "Vehicles", desc = "All the cars go, then change their minds."}
+-- chaos.effect{name = "Heading Zero", type = "short", category = "Vehicles", desc = "All the cars suddenly face north."}
+-- chaos.effect{name = "Broken Traffic Light", type = "short", category = "Vehicles", desc = "Red. Green. Red. Green."}
+-- chaos.effect{name = "Budget Tornado", type = "short", category = "Vehicles", desc = "Spins everyone around, just not very high."}
+-- chaos.effect{name = "Hot Potato", type = "short", category = "Vehicles", desc = "One car nearby is going to pop. We won't say which."}
+-- chaos.effect{name = "Ceiling Parking", type = "short", category = "Vehicles", desc = "Cars hang above the road and wait."}
+-- chaos.effect{name = "Motorcade", type = "short", category = "Vehicles", desc = "Cars drive with you like you're the president."}
+-- chaos.effect{name = "Taxi from Hell", type = "short", category = "Vehicles", desc = "Bulldozers roar past. No drivers. No reason."}
+-- chaos.effect{name = "Jelly Steering", type = "short", category = "Vehicles", desc = "Your car wags like a tail."}
+-- chaos.effect{name = "Nose to the Wind", type = "short", category = "Vehicles", desc = "Every four seconds your car decides where it's going."}
+-- chaos.effect{name = "Little Train That Could", type = "short", category = "Vehicles", desc = "All the cars line up behind you."}
+-- chaos.effect{name = "Dominoes", type = "short", category = "Peds", desc = "Pedestrians fall one by one, nearest first."}
+-- chaos.effect{name = "Mole Holes", type = "short", category = "Peds", desc = "Pedestrians sink waist-deep into the ground and pop back out."}
+-- chaos.effect{name = "Switcheroo", type = "short", category = "Peds", desc = "Pedestrians swap places and nobody's surprised."}
+-- chaos.effect{name = "Everybody to the Middle!", type = "short", category = "Peds", desc = "Disco night. Gentlemen's choice. Everyone's chosen."}
+-- chaos.effect{name = "City Photographer", type = "short", category = "Peds", desc = "Freeze! Say cheese! Flash!"}
+-- chaos.effect{name = "Invisible Thug", type = "short", category = "Peds", desc = "Someone's shoving pedestrians. No one's there."}
+-- chaos.effect{name = "Knight's Move", type = "short", category = "Player", desc = "Two forward, one sideways. You're a chess piece."}
+-- chaos.effect{name = "Laggy Internet", type = "short", category = "Player", desc = "Lag. But in real life."}
+-- chaos.effect{name = "You're a Battery", type = "short", category = "Player", desc = "You spark and zap. Yourself too."}
+-- chaos.effect{name = "Power Saving Mode", type = "short", category = "Time", desc = "Reality's battery is running low."}
+-- chaos.effect{name = "Reality Failed to Load", type = "short", category = "World", desc = "The picture changes every three seconds. Looking for a normal one."}
+-- chaos.effect{name = "Door Maze", type = "short", category = "World", desc = "Doors grow up around you. None of them leads anywhere."}
+-- chaos.effect{name = "The Floor Is Lava", type = "short", category = "World", desc = "Stand still and you'll hop."}
+-- chaos.effect{name = "Santa Rain", type = "short", category = "World", desc = "Santas fall from the sky. Beard first."}
+-- chaos.effect{name = "You're Santa Now", type = "short", category = "Player", desc = "You're Santa Claus. There's no way back."}
+-- chaos.effect{name = "Air Delivery", type = "short", category = "World", desc = "A reindeer sleigh circles you and bombs you with presents."}
+-- chaos.effect{name = "Santa Is Watching", type = "short", category = "World", desc = "Wherever you turn, there's Santa."}
+-- chaos.effect{name = "Herring Under a Fur Coat", type = "short", category = "World", desc = "It's a Russian salad. First the herring falls. Then the coat."}
+-- chaos.effect{name = "Surprise Present", type = "short", category = "World", desc = "Boxes fall. Some of them go bang."}
+-- chaos.effect{name = "High at 23:59", type = "short", category = "Player", desc = "Hold on to the asphalt. It's holding on to you."}
+-- chaos.effect{name = "Lying in the Canal", type = "short", category = "Player", desc = "Your legs are done. Carp swim by and sympathise."}
+-- chaos.effect{name = "Greetings from the Planets", type = "short", category = "Player", desc = "Saturn wishes you health, Mars says hi."}
+-- chaos.effect{name = "Seeing Squirrels", type = "short", category = "Animals", desc = "The kind you see after too much champagne. She brought friends."}
+-- chaos.effect{name = "Time Ate Too Much", type = "short", category = "Time", desc = "The clock goes wherever it wants. The minutes are sticky."}
+-- chaos.effect{name = "The Reindeer Quit", type = "short", category = "Animals", desc = "Real reindeer spiral off into the sky."}
+-- chaos.effect{name = "Bear with a Guitar", type = "short", category = "Animals", desc = "A polar bear is singing. You can't make out the words."}
+-- chaos.effect{name = "Office Party", type = "short", category = "Peds", desc = "The whole town has already celebrated."}
+-- chaos.effect{name = "Human Firecrackers", type = "short", category = "Peds", desc = "Pedestrians shoot up and pop in the sky."}
+-- chaos.effect{name = "Burn, Little Tree", type = "short", category = "World", desc = "Everyone dances around the tree. It grew right where you stood."}
+-- chaos.effect{name = "Midnight Bells", type = "short", category = "World", desc = "BONG. BONG. BONG. The whole town jumps on every strike."}
+-- chaos.effect{name = "New Year Every Three Seconds", type = "short", category = "Time", desc = "2027, 2028, 2029... You're getting old."}
+-- chaos.effect{name = "Address from the TV", type = "short", category = "World", desc = "TVs gather around you with something important to say."}
+-- chaos.effect{name = "String-Light City", type = "short", category = "Vehicles", desc = "Cars shimmer like cheap string lights."}
+-- chaos.effect{name = "Enjoy Your Bath!", type = "short", category = "Player", desc = "You're in a bathtub. You drive a bathtub. Possibly in the wrong city."}
+-- chaos.effect{name = "Grandma's Carpet", type = "short", category = "Player", desc = "The carpet off grandma's wall came alive and is yanking you upwards."}
+-- chaos.effect{name = "January First", type = "short", category = "Peds", desc = "Everyone's lying down. Nobody wants anything. Time crawls."}
+-- chaos.effect{name = "December 31st Forever", type = "short", category = "Time", desc = "One minute to midnight. It will never end."}
+-- chaos.effect{name = "Make a Wish", type = "short", category = "Player", desc = "Stand still for health. Drive for speed. Honk for the sky. Wishes are taken literally."}
+-- chaos.effect{name = "My New Year's Resolution", type = "short", category = "Player", desc = "You made a promise. Break it and your conscience hits first."}
+-- chaos.effect{name = "Secret Santa Gave Away Your Car", type = "short", category = "Vehicles", desc = "A pedestrian got the keys. You're a passenger now."}
+-- chaos.effect{name = "Short-Circuited Lights", type = "short", category = "Vehicles", desc = "A spark jumps from car to car. Sooner or later it'll get to you."}
+-- chaos.effect{name = "Living Christmas Tree", type = "short", category = "Peds", desc = "Nobody bought a tree, so the pedestrians became one. It spins and blinks."}
+-- chaos.effect{name = "Black Ice, No Salt Trucks", type = "short", category = "Vehicles", desc = "No snow, but there's ice. Cars go where they were going, not where they steer."}
+-- chaos.effect{name = "Which One of You Is Santa?", type = "short", category = "Peds", desc = "He's among the pedestrians, without the beard. You'll hear a \"ho-ho\" near him. The rest get offended."}
+-- chaos.effect{name = "Invisible Snowball Fight", type = "short", category = "Peds", desc = "Pedestrians throw glowing snowballs at you. Dodge. Punch or honk to throw one back."}
+-- chaos.effect{name = "Advent Calendar", type = "short", category = "World", desc = "Every window is stronger than the last. Better not live to see the twenty-fifth."}
+-- chaos.effect{name = "A Year in a Minute", type = "short", category = "Time", desc = "Twelve months in a row, each with its own quirks."}
+-- chaos.effect{name = "One More Spoonful", type = "short", category = "Player", desc = "You overate. You can't go fast, but your burps knock people over."}
+-- chaos.effect{name = "Mass Mailing", type = "short", category = "Player", desc = "All your contacts are greeting you at once. Your phone's heating up."}
+-- chaos.effect{name = "Wrong Car, Happy New Year", type = "short", category = "Vehicles", desc = "All the cars are identical. Every eight seconds you're sitting in the wrong one."}
+-- chaos.effect{name = "Holiday Gridlock", type = "short", category = "Vehicles", desc = "December 31st, six p.m. Everyone's stuck, out of their cars and arguing."}
+-- chaos.effect{name = "Christmas Loan", type = "short", category = "Vehicles", desc = "Debt collectors take your car piece by piece."}
+-- chaos.effect{name = "A Toast!", type = "short", category = "Player", desc = "You can't refuse. Every toast makes the world softer."}
+-- chaos.effect{name = "You're the Firework", type = "short", category = "Player", desc = "The fuse burns for five seconds. Everyone can see the show, especially you."}
+-- chaos.effect{name = "Falling Star", type = "short", category = "World", desc = "A star falls nearby. Get under it and you're lucky. If you don't, the asphalt is."}
+-- chaos.effect{name = "Forty Below", type = "short", category = "Player", desc = "You're freezing. Warm up with people, cars or movement, or you'll turn into an icicle."}
+-- chaos.effect{name = "Naughty or Nice", type = "short", category = "Player", desc = "For twenty seconds everything you do is written down. Then it's read out."}
+-- chaos.effect{name = "Karaoke in the Cold", type = "short", category = "Player", desc = "Hit the horn or jump right on the flash. Hit it and the crowd cheers. Miss and the crowd remembers."}
+-- chaos.effect{name = "Holiday Fortune-Telling", type = "short", category = "World", desc = "Predictions come true in five seconds. Every last one."}
+-- chaos.effect{name = "Kids in the Back Seat", type = "short", category = "Vehicles", desc = "They're going to grandma's and pressing everything that can be pressed."}
+-- chaos.effect{name = "GTA 1997", type = "short", category = "Player", desc = "The view from above, like the very first game. Good luck with the corners."}
+-- chaos.effect{name = "You're Under Surveillance", type = "short", category = "Player", desc = "You're only seen through street cameras. They switch as you walk away."}
+-- chaos.effect{name = "Director on Something", type = "short", category = "Player", desc = "A brilliant new angle every two seconds."}
+-- chaos.effect{name = "Through a Stranger's Eyes", type = "short", category = "Player", desc = "You see yourself through someone else's eyes. The eyes keep changing."}
+-- chaos.effect{name = "Vertigo", type = "short", category = "Player", desc = "The camera pulls away but you stay the same size. Hitchcock would be proud."}
+-- chaos.effect{name = "Face to Face", type = "short", category = "Player", desc = "The camera looks at you from the front. You'll find out what's ahead on impact."}
+-- chaos.effect{name = "Platformer", type = "short", category = "Player", desc = "Strictly side view. Now find the mushrooms and the princess."}
+-- chaos.effect{name = "Australia", type = "short", category = "Player", desc = "The world flipped upside down. You didn't."}
+-- chaos.effect{name = "Rewind", type = "short", category = "Time", desc = "Every nine seconds the tape jams and you're wound back."}
+-- chaos.effect{name = "Groundhog Day", type = "short", category = "Time", desc = "Every fifteen seconds everything goes back to its place: you, the cars, the people."}
+-- chaos.effect{name = "Wheel-Powered Clock", type = "short", category = "Time", desc = "Time only passes while you move. A hundred meters is two hours."}
+-- chaos.effect{name = "Theory of Relativity", type = "short", category = "Time", desc = "The faster you drive, the slower time goes. Signed by Einstein."}
+-- chaos.effect{name = "Overpriced Action Movie", type = "short", category = "Time", desc = "Every crash plays in slow motion. The budget isn't made of rubber."}
+-- chaos.effect{name = "Red Light, Green Light", type = "short", category = "Player", desc = "Don't move on \"freeze\". Whoever twitches goes flying."}
+-- chaos.effect{name = "The Bus from That Movie", type = "short", category = "Vehicles", desc = "Go below 50 km/h and the bomb ticks. When it's done ticking, it's done."}
+-- chaos.effect{name = "Hot and Cold", type = "short", category = "World", desc = "There's treasure buried nearby. Follow the hints."}
+-- chaos.effect{name = "Rush Delivery", type = "short", category = "World", desc = "Reach the blue pillar of light in 35 seconds. The boss is on edge."}
+-- chaos.effect{name = "Commander Says", type = "short", category = "Player", desc = "Follow orders. If the commander didn't say it, don't."}
+-- chaos.effect{name = "No Left Turns", type = "short", category = "Player", desc = "Left turns are banned in this city. Completely."}
+-- chaos.effect{name = "Sumo", type = "short", category = "Vehicles", desc = "You're in the ring. The cars want you out, the ring won't let you go."}
+-- chaos.effect{name = "Tag", type = "short", category = "Peds", desc = "The red pedestrian is it. If they touch you, you're it."}
+-- chaos.effect{name = "The Last Sock Casino", type = "short", category = "Player", desc = "The wheel spins every eight seconds. The stake is you."}
+-- chaos.effect{name = "Trial by Pedestrians", type = "short", category = "Peds", desc = "A jury off the street decides if you're guilty. Of what doesn't matter."}
+-- chaos.effect{name = "Honest Traffic Cop", type = "short", category = "Vehicles", desc = "Go over 80 and get a star. Drive nicely and stars are taken off."}
+-- chaos.effect{name = "Golden Chicken", type = "short", category = "Animals", desc = "Catch it and everything will be fine. It disagrees."}
+-- chaos.effect{name = "Street Race", type = "short", category = "Vehicles", desc = "The cars around you bolted for the finish. Beat them to the yellow pillar."}
+-- chaos.effect{name = "Horn Catapult", type = "short", category = "Vehicles", desc = "Honk and the car ahead flies off. Finally, a horn that works."}
+-- chaos.effect{name = "Jedi at the Wheel", type = "short", category = "Vehicles", desc = "The car ahead hovers in front of you. Honk or shoot to throw it."}
+-- chaos.effect{name = "Tank Recoil", type = "short", category = "Player", desc = "Every shot throws you back. Aim down in life."}
+-- chaos.effect{name = "Long-Distance Body Swap", type = "short", category = "Player", desc = "Shoot or swing a fist and you're standing where the one ahead was. And they're where you were."}
+-- chaos.effect{name = "The Midas Touch", type = "short", category = "Player", desc = "Everything you touch freezes into gold. Don't touch your sandwich."}
+-- chaos.effect{name = "Jetpack Without the Pack", type = "short", category = "Player", desc = "Hold jump (handbrake in a car) to fly up. Fuel for three seconds."}
+-- chaos.effect{name = "Involuntary Trailer", type = "short", category = "Vehicles", desc = "The nearest car is tied to you with an invisible rope. The driver is outraged."}
+-- chaos.effect{name = "Portals", type = "short", category = "World", desc = "Blue and orange. Go in one, fly out of the other."}
+-- chaos.effect{name = "Wandering Soul", type = "short", category = "Player", desc = "Every six seconds you're thrown to where a random pedestrian was."}
+-- chaos.effect{name = "Swapped Pedals", type = "short", category = "Vehicles", desc = "Gas is brake, brake is gas. Did you buy that license?"}
+-- chaos.effect{name = "Office Zombie Virus", type = "short", category = "Peds", desc = "One pedestrian caught a case of the Mondays. It spreads by touch."}
+-- chaos.effect{name = "Flash Mob in Your Honor", type = "short", category = "Peds", desc = "Pedestrians copy your every move: turning, running, jumping."}
+-- chaos.effect{name = "Don't Look Away", type = "short", category = "Peds", desc = "While you look at the pedestrians, they stand still. When you don't, they're closer."}
+-- chaos.effect{name = "Private Army off the Bus", type = "short", category = "Peds", desc = "Five pedestrians decided you're their commander and armed themselves."}
+-- chaos.effect{name = "Everyone Arrests Everyone", type = "short", category = "Peds", desc = "Every pedestrian is suddenly a cop. Everything will be arrested."}
+-- chaos.effect{name = "Blue vs. Red", type = "short", category = "Peds", desc = "The street split into two teams and is fighting. Nobody remembers why."}
+-- chaos.effect{name = "All Change", type = "short", category = "Vehicles", desc = "Every seven seconds the drivers switch cars. Nobody has their own anymore."}
+-- chaos.effect{name = "The Snap", type = "short", category = "World", desc = "Half of everything disappears. Then it turns out it was a mistake."}
+-- chaos.effect{name = "Hitchhiker from Nowhere", type = "short", category = "Peds", desc = "A pedestrian gets in your car and tells you about life."}
+-- chaos.effect{name = "The City Obeys Your Pedal", type = "short", category = "Vehicles", desc = "All traffic goes exactly as fast as you. You stop, everyone stops."}
+-- chaos.effect{name = "Tilted City", type = "short", category = "World", desc = "Someone tilted the planet. Everything slowly slides one way, then another."}
+-- chaos.effect{name = "Autopilot with a Clown Degree", type = "short", category = "Vehicles", desc = "You're not the driver anymore. The car drives itself, and on foot your legs do the walking."}
+-- chaos.effect{name = "Unluckiest Driver Alive", type = "short", category = "Vehicles", desc = "The whole city is chasing one random car. For once it isn't yours."}
+-- chaos.effect{name = "Weather Under Your Hood", type = "short", category = "Weather", desc = "Speed up and a storm begins. Slow down and it's sunny."}
+-- chaos.effect{name = "The UFO Chose You", type = "short", category = "World", desc = "Beam. Lift. Examination. Returned to the wrong place."}
+-- chaos.effect{name = "Forgot to Pay the Power Bill", type = "short", category = "World", desc = "Midnight, the streetlights are out. The only thing glowing is you."}
+-- chaos.effect{name = "Black Hole Out for a Walk", type = "short", category = "World", desc = "A little black hole wanders nearby, sucks everyone in, then sneezes."}
+-- chaos.effect{name = "On a Rubber Band", type = "short", category = "Player", desc = "You're tied to this spot. You can leave, but not for long."}
+-- chaos.effect{name = "Chased by Yourself", type = "short", category = "Player", desc = "Your shadow runs in your footsteps, four seconds behind. Don't let it catch you."}
+-- chaos.effect{name = "You're in an RPG", type = "short", category = "Player", desc = "You get XP for everything. With every level the whole city feels your aura."}
+-- chaos.effect{name = "Mom in the Passenger Seat", type = "short", category = "Vehicles", desc = "Mom can see the speedometer. Mom knows how to pull the handbrake."}
+-- chaos.effect{name = "The GPS Hates You", type = "short", category = "Vehicles", desc = "It guides you. It knows what you did last summer."}
+-- chaos.effect{name = "The Whole City Changed Its Mind", type = "instant", category = "Vehicles", desc = "All the cars turn around at once and drive back just as fast."}
+-- chaos.effect{name = "Climbed Something", type = "instant", category = "Player", desc = "You're on the tallest roof around. Getting down is your problem."}
+-- chaos.effect{name = "Car Tower", type = "instant", category = "Vehicles", desc = "The nearest cars stack into a tower right in front of you."}
+-- chaos.effect{name = "Emergency Brake", type = "instant", category = "Vehicles", desc = "The car stops. You don't."}
+-- chaos.effect{name = "Group Photo", type = "instant", category = "Peds", desc = "Pedestrians line up in front of you. Say cheese."}
+-- chaos.effect{name = "You're Blocked In", type = "instant", category = "Vehicles", desc = "Cars parked around you, noses in. Politely."}
+-- chaos.effect{name = "Drivers on Roofs", type = "instant", category = "Vehicles", desc = "All the drivers are sitting on the roof. The cars don't know."}
+-- chaos.effect{name = "Space Shrank", type = "instant", category = "World", desc = "Everything around is now twice as close to you."}
+-- chaos.effect{name = "Out of Phase", type = "instant", category = "World", desc = "The whole world was moved six meters to the right. They forgot you."}
+-- chaos.effect{name = "It Was a Dream", type = "instant", category = "Time", desc = "You're carried into the sky, then wake up in the same place. Or not yet?"}
+-- chaos.effect{name = "MISSION FAILED", type = "instant", category = "Player", desc = "Nobody explained what the mission was."}
+-- chaos.effect{name = "Police Prank", type = "instant", category = "Player", desc = "Five stars! In four seconds they'll admit it was a joke. Usually."}
+-- chaos.effect{name = "The Chosen One", type = "instant", category = "Peds", desc = "One pedestrian has been chosen. The sky awaits only them."}
+-- chaos.effect{name = "Long Time No See", type = "instant", category = "Peds", desc = "An old acquaintance appears right in front of you. You don't remember the name."}
+-- chaos.effect{name = "SURPRISE!", type = "instant", category = "Peds", desc = "There are ten people behind you and they're all yelling."}
+-- chaos.effect{name = "Heist of the Century", type = "instant", category = "Vehicles", desc = "A random pedestrian is already driving your car. You aren't."}
+-- chaos.effect{name = "Lost Keys", type = "instant", category = "Vehicles", desc = "You're outside, the car's locked, the keys are inside. A classic."}
+-- chaos.effect{name = "Heads or Tails", type = "instant", category = "Player", desc = "A coin decides whether you're healthy or barely."}
+-- chaos.effect{name = "Vehicle Inspection", type = "instant", category = "Vehicles", desc = "The inspector looked at your car. It's either good as new or as good as his."}
+-- chaos.effect{name = "Airing Out", type = "instant", category = "Vehicles", desc = "Every car's windows popped out at once. Refreshing."}
+-- chaos.effect{name = "Lightning Knows Your Address", type = "instant", category = "Weather", desc = "One bolt. Delivered in person."}
+-- chaos.effect{name = "Ripples in the Asphalt", type = "instant", category = "World", desc = "Something big was dropped into the asphalt. The wave rolled out from you."}
+-- chaos.effect{name = "One Piano. Just for You", type = "instant", category = "World", desc = "Two seconds of shadow, then music."}
+-- chaos.effect{name = "Cow on the Hood", type = "instant", category = "Animals", desc = "She just decided to lie down. Drive around."}
+-- chaos.effect{name = "Your Bus Is Here", type = "instant", category = "Vehicles", desc = "It arrived. From above. Fare paid."}
+-- chaos.effect{name = "Human Cannonball, but a Car", type = "instant", category = "Vehicles", desc = "The nearest car is fired over the horizon."}
+-- chaos.effect{name = "The Ramp That Isn't There", type = "instant", category = "Vehicles", desc = "Your wheels found it."}
+-- chaos.effect{name = "Wrong Way", type = "instant", category = "Vehicles", desc = "Your car instantly goes backwards just as fast."}
+-- chaos.effect{name = "Broken Time Zone", type = "instant", category = "Time", desc = "What time is it? Correct answer: yes."}
+-- chaos.effect{name = "Get Down!", type = "instant", category = "Peds", desc = "Somebody yelled \"get down\" and everyone believed it."}
+-- chaos.effect{name = "Emergency Stop of the Planet", type = "instant", category = "World", desc = "Earth stopped for a second. Everyone without a seat belt kept going."}
+-- chaos.effect{name = "Perfect Parking", type = "instant", category = "Vehicles", desc = "The cars around you instantly parked in a neat row. Perfectionists weep with joy."}
+-- chaos.effect{name = "You've Been Replaced", type = "instant", category = "Player", desc = "You and the nearest driver swapped lives. Theirs is moving right now."}
+-- chaos.effect{name = "Friendly Slap on the Back", type = "instant", category = "Player", desc = "From someone very strong. They missed you."}

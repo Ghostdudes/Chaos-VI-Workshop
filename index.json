@@ -3,6 +3,3214 @@
  "raw": "https://raw.githubusercontent.com/Ghostdudes/Chaos-VI-Workshop/main/packs/",
  "packs": [
   {
+   "id": "absurd-chaos",
+   "name": "Absurd Chaos",
+   "author": "Kit1112",
+   "description": "257 absurd effects, each with its own idea: portals, tag, a sidescroller camera, a UFO, a car that is a gift now, and a New Year that never ends. In English; the Russian version is Absurd Chaos (Russian). Install one of the two.",
+   "version": "1.0.0",
+   "link": "https://github.com/Kit1112",
+   "updated": "2026-12-24T22:24:13+01:00",
+   "files": [
+    {
+     "path": "absurd.lua",
+     "size": 19899,
+     "sha256": "a164d9e3a2a5c1da92dc7fb6a8a7663be631679b8f27b162c19c52766fd1f5f1"
+    },
+    {
+     "path": "big_ideas.lua",
+     "size": 58061,
+     "sha256": "7672df6feae66e0a9bf54ca94bfae494f0c029f91e4b6d6c4f3c3a57c09ed52d"
+    },
+    {
+     "path": "classics.lua",
+     "size": 13569,
+     "sha256": "989ad42024c86520e59434bd0884f71d4f4f1dfc23694e9b9b71eb105731c167"
+    },
+    {
+     "path": "corn_and_toilets.lua",
+     "size": 4131,
+     "sha256": "421cea7dcad6877f25736923a2f8b559d2b5d8410c361ff9cd6fdf0da8f950ec"
+    },
+    {
+     "path": "effects_list.lua",
+     "size": 36272,
+     "sha256": "442486a2a2f629d321683975a8c36e957b7eb0df187e1a09475f91eb32691be3"
+    },
+    {
+     "path": "instant.lua",
+     "size": 20267,
+     "sha256": "ffb626fb9db76405a112e8ea44c297d0ca142d0014b6ca6cb8e075e340deeb26"
+    },
+    {
+     "path": "new_year.lua",
+     "size": 24377,
+     "sha256": "abf642f595a6a75a0c23ccfea74145336dbd83e4252af95f8a04ddbbea2a1649"
+    },
+    {
+     "path": "new_year_rules.lua",
+     "size": 34310,
+     "sha256": "fa6686c23b22b07a95bc85705ff60d016f2a04c2ad174f5e6ade54820df98abc"
+    },
+    {
+     "path": "odds_and_ends.lua",
+     "size": 25579,
+     "sha256": "430e064ec2eee42b203be59758ee022b1bd304345d0e20b55a4fd3dee829ebdb"
+    },
+    {
+     "path": "pack.json",
+     "size": 362,
+     "sha256": "649400822d97f0d6552e53376c2f11677b3952bde9b22560c99ab9c6df6c002d"
+    }
+   ],
+   "effects": [
+    {
+     "name": "Corn Madness",
+     "type": "short",
+     "category": "World"
+    },
+    {
+     "name": "Reverse Gear",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Everyone else's cars tear along backwards."
+    },
+    {
+     "name": "Nobody Move",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Every car stops dead, yours included."
+    },
+    {
+     "name": "Spinning Tops",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Cars spin on the spot."
+    },
+    {
+     "name": "Wheels Up",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Every car nearby flips onto its roof."
+    },
+    {
+     "name": "Invisible Cars",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Everyone else's cars vanish. The drivers ride on air."
+    },
+    {
+     "name": "Ghost Cars",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Cars turn see-through."
+    },
+    {
+     "name": "Crosswind",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Cars get blown sideways."
+    },
+    {
+     "name": "Pigsty on Wheels",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Every car is caked in mud up to the roof."
+    },
+    {
+     "name": "Engines on Life Support",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Everyone else's engines are barely alive and smoking."
+    },
+    {
+     "name": "Everybody Stalls",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Everyone else's engine cuts out."
+    },
+    {
+     "name": "Open House",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Every door on every car swings open."
+    },
+    {
+     "name": "Car Carousel",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Cars circle around you."
+    },
+    {
+     "name": "Car Repellent",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Cars fly away from you."
+    },
+    {
+     "name": "Bubble Cars",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Everyone else's cars float up into the air."
+    },
+    {
+     "name": "In the Headlights",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Cars turn their noses to face you."
+    },
+    {
+     "name": "Drunk Drivers",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Everyone else's cars weave about."
+    },
+    {
+     "name": "Light Show",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Every car flashes its headlights."
+    },
+    {
+     "name": "Grasshopper Car",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Your car keeps hopping."
+    },
+    {
+     "name": "Airplane Mode",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Pick up some speed and your car takes off."
+    },
+    {
+     "name": "Kick in the Bumper",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Your car instantly gains 60 m/s."
+    },
+    {
+     "name": "Turtle Mode",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Your car won't go faster than 20 km/h."
+    },
+    {
+     "name": "Hands Up",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Everyone around you surrenders."
+    },
+    {
+     "name": "Everybody Get Down",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Everyone nearby ducks in terror."
+    },
+    {
+     "name": "Hop Hop Hop",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians won't stop jumping."
+    },
+    {
+     "name": "Pilgrims",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Everyone walks to you."
+    },
+    {
+     "name": "What Are You Looking At",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Everyone turns and stares at you."
+    },
+    {
+     "name": "Speedwalkers",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians move three times faster."
+    },
+    {
+     "name": "Sleepy Kingdom",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians can barely move."
+    },
+    {
+     "name": "Ghost Town",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians turn see-through."
+    },
+    {
+     "name": "Party Balloons",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians float away."
+    },
+    {
+     "name": "Mass Fainting",
+     "type": "instant",
+     "category": "Peds",
+     "desc": "Everyone around you drops."
+    },
+    {
+     "name": "People Vacuum",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians get sucked towards you."
+    },
+    {
+     "name": "Force Field",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Whoever comes close goes flying."
+    },
+    {
+     "name": "Ring Dance",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians get swept round in a circle."
+    },
+    {
+     "name": "Giants and Gnomes",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians come in every size: some huge, some tiny."
+    },
+    {
+     "name": "Bottomless Magazine",
+     "type": "short",
+     "category": "Player",
+     "desc": "You never run out of ammo."
+    },
+    {
+     "name": "Hiccups",
+     "type": "short",
+     "category": "Player",
+     "desc": "You keep getting bounced on the spot."
+    },
+    {
+     "name": "Banana Peel",
+     "type": "short",
+     "category": "Player",
+     "desc": "You keep falling over."
+    },
+    {
+     "name": "You're a Ghost",
+     "type": "short",
+     "category": "Player",
+     "desc": "You turn see-through."
+    },
+    {
+     "name": "Springs for Legs",
+     "type": "short",
+     "category": "Player",
+     "desc": "You keep getting launched into the sky. Soft landings included."
+    },
+    {
+     "name": "Whirligig",
+     "type": "short",
+     "category": "Player",
+     "desc": "You spin on the spot."
+    },
+    {
+     "name": "Dry Thunderstorm",
+     "type": "short",
+     "category": "World",
+     "desc": "Lightning flashes nonstop."
+    },
+    {
+     "name": "Ring of Fire",
+     "type": "instant",
+     "category": "World",
+     "desc": "A circle of fire flares up around you."
+    },
+    {
+     "name": "Fireworks",
+     "type": "short",
+     "category": "World",
+     "desc": "Explosions high overhead."
+    },
+    {
+     "name": "Explosive Tail",
+     "type": "short",
+     "category": "World",
+     "desc": "While you move, things blow up behind you."
+    },
+    {
+     "name": "Freeze Frame",
+     "type": "short",
+     "category": "World",
+     "desc": "People and other cars freeze in place."
+    },
+    {
+     "name": "Shake-Up",
+     "type": "instant",
+     "category": "World",
+     "desc": "Everything around you jumps at once."
+    },
+    {
+     "name": "Bicycle Fountain",
+     "type": "instant",
+     "category": "World",
+     "desc": "Eight bikes appear around you and fly apart."
+    },
+    {
+     "name": "Corn Field",
+     "type": "short",
+     "category": "World",
+     "desc": "Corn grows up around you."
+    },
+    {
+     "name": "Toilet Rain",
+     "type": "short",
+     "category": "World",
+     "desc": "Toilets fall from the sky."
+    },
+    {
+     "name": "Corn Volcano",
+     "type": "short",
+     "category": "World",
+     "desc": "You erupt with corn."
+    },
+    {
+     "name": "Pumpkin Heads",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians have pumpkins for heads."
+    },
+    {
+     "name": "The Great Move",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Everyone's hauling sofas, beds and pianos on the roof."
+    },
+    {
+     "name": "Toilet of Destiny",
+     "type": "short",
+     "category": "Player",
+     "desc": "A toilet hangs above you. It just hangs there."
+    },
+    {
+     "name": "Polar Bear on Vacation",
+     "type": "short",
+     "category": "Animals",
+     "desc": "A polar bear flew to Florida and is looking for you."
+    },
+    {
+     "name": "Chicken Mafia",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Fifteen chickens came to have a word."
+    },
+    {
+     "name": "Shark Tornado",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Sharks fall from the sky. Yes, like in that movie."
+    },
+    {
+     "name": "UFO Takes the Cows",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Cows slowly drift off into the sky."
+    },
+    {
+     "name": "Armadillo Football",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Someone's kicking armadillos at you."
+    },
+    {
+     "name": "Piano in the Bushes",
+     "type": "short",
+     "category": "World",
+     "desc": "Every three seconds a piano lands nearby."
+    },
+    {
+     "name": "Don't Blink",
+     "type": "short",
+     "category": "World",
+     "desc": "Mannequins surround you. They're closer every time."
+    },
+    {
+     "name": "Banana Exhaust",
+     "type": "short",
+     "category": "World",
+     "desc": "You leave a trail of bananas behind you."
+    },
+    {
+     "name": "Bowling Alley",
+     "type": "short",
+     "category": "World",
+     "desc": "Pins pop up ahead, a ball rolls up behind."
+    },
+    {
+     "name": "Obstacle Course",
+     "type": "short",
+     "category": "World",
+     "desc": "Sofas and traffic cones keep popping up in front of you."
+    },
+    {
+     "name": "Every Alarm in Town",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Every car on the block is wailing."
+    },
+    {
+     "name": "Car Wave",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Cars bounce in a wave that rolls out from you."
+    },
+    {
+     "name": "Car Waltz",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Cars waltz gently: left, right, left."
+    },
+    {
+     "name": "Lowriders",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "All the traffic bounces on hydraulics."
+    },
+    {
+     "name": "Leapfrog",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Every second two random cars swap places."
+    },
+    {
+     "name": "Hazard Light Disco",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Turn signals blink any way they like."
+    },
+    {
+     "name": "Brakes Are for Cowards",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Your car won't go slower than 90 km/h."
+    },
+    {
+     "name": "Sideways Parking",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Cars lie down on their side and just keep driving."
+    },
+    {
+     "name": "Well, Hello!",
+     "type": "short",
+     "category": "Peds",
+     "desc": "A random pedestrian appears right in your face."
+    },
+    {
+     "name": "Ice Underfoot",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians slide forward like on a rink."
+    },
+    {
+     "name": "Elevator to the Sky",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Every second somebody suddenly goes up."
+    },
+    {
+     "name": "Breathing People",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians inflate and deflate."
+    },
+    {
+     "name": "Stop and Go",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Freeze and unfreeze: everyone stops every three seconds."
+    },
+    {
+     "name": "Autograph Session",
+     "type": "short",
+     "category": "Peds",
+     "desc": "You're a celebrity: a crowd follows you around."
+    },
+    {
+     "name": "Jet-Powered Fart",
+     "type": "short",
+     "category": "Player",
+     "desc": "Every now and then you're violently propelled forward."
+    },
+    {
+     "name": "Countdown",
+     "type": "short",
+     "category": "Player",
+     "desc": "10, 9, 8... Nobody knows what happens at zero."
+    },
+    {
+     "name": "Anvil of Fate",
+     "type": "short",
+     "category": "World",
+     "desc": "Just like in the cartoons. Look up."
+    },
+    {
+     "name": "Falling Whale",
+     "type": "short",
+     "category": "Animals",
+     "desc": "A whale and a little philosophy."
+    },
+    {
+     "name": "Donut Halo",
+     "type": "short",
+     "category": "Player",
+     "desc": "You're the patron saint of snacks."
+    },
+    {
+     "name": "Ghost Ship on a Leash",
+     "type": "short",
+     "category": "World",
+     "desc": "The Flying Dutchman has you in tow."
+    },
+    {
+     "name": "Line for the Toilet",
+     "type": "short",
+     "category": "Player",
+     "desc": "Toilets follow you. They were here first."
+    },
+    {
+     "name": "Toaster Attack",
+     "type": "short",
+     "category": "World",
+     "desc": "Toasters jump at you. One has bread in it."
+    },
+    {
+     "name": "Crocodile of Two Minds",
+     "type": "short",
+     "category": "Animals",
+     "desc": "A two-headed alligator. The heads argue over who goes first."
+    },
+    {
+     "name": "Raccoon Tax Office",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Raccoons came to audit your pockets."
+    },
+    {
+     "name": "Dolphins in the Asphalt",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Asphalt is liquid if you're a dolphin."
+    },
+    {
+     "name": "Cow Express",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Cows whoosh past. Stops on request."
+    },
+    {
+     "name": "Pig in the Sky",
+     "type": "short",
+     "category": "Animals",
+     "desc": "You did say: when pigs fly."
+    },
+    {
+     "name": "Rooster Alarm Clock",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Cock-a-doodle-doo. Up. Cock-a-doodle-doo. Down."
+    },
+    {
+     "name": "Crab Traffic",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Everyone drives sideways."
+    },
+    {
+     "name": "Five Seconds Ago",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "All the cars go, then change their minds."
+    },
+    {
+     "name": "Heading Zero",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "All the cars suddenly face north."
+    },
+    {
+     "name": "Broken Traffic Light",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Red. Green. Red. Green."
+    },
+    {
+     "name": "Budget Tornado",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Spins everyone around, just not very high."
+    },
+    {
+     "name": "Hot Potato",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "One car nearby is going to pop. We won't say which."
+    },
+    {
+     "name": "Ceiling Parking",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Cars hang above the road and wait."
+    },
+    {
+     "name": "Motorcade",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Cars drive with you like you're the president."
+    },
+    {
+     "name": "Taxi from Hell",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Bulldozers roar past. No drivers. No reason."
+    },
+    {
+     "name": "Jelly Steering",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Your car wags like a tail."
+    },
+    {
+     "name": "Nose to the Wind",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Every four seconds your car decides where it's going."
+    },
+    {
+     "name": "Little Train That Could",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "All the cars line up behind you."
+    },
+    {
+     "name": "Dominoes",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians fall one by one, nearest first."
+    },
+    {
+     "name": "Mole Holes",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians sink waist-deep into the ground and pop back out."
+    },
+    {
+     "name": "Switcheroo",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians swap places and nobody's surprised."
+    },
+    {
+     "name": "Everybody to the Middle!",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Disco night. Gentlemen's choice. Everyone's chosen."
+    },
+    {
+     "name": "City Photographer",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Freeze! Say cheese! Flash!"
+    },
+    {
+     "name": "Invisible Thug",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Someone's shoving pedestrians. No one's there."
+    },
+    {
+     "name": "Knight's Move",
+     "type": "short",
+     "category": "Player",
+     "desc": "Two forward, one sideways. You're a chess piece."
+    },
+    {
+     "name": "Laggy Internet",
+     "type": "short",
+     "category": "Player",
+     "desc": "Lag. But in real life."
+    },
+    {
+     "name": "You're a Battery",
+     "type": "short",
+     "category": "Player",
+     "desc": "You spark and zap. Yourself too."
+    },
+    {
+     "name": "Power Saving Mode",
+     "type": "short",
+     "category": "Time",
+     "desc": "Reality's battery is running low."
+    },
+    {
+     "name": "Reality Failed to Load",
+     "type": "short",
+     "category": "World",
+     "desc": "The picture changes every three seconds. Looking for a normal one."
+    },
+    {
+     "name": "Door Maze",
+     "type": "short",
+     "category": "World",
+     "desc": "Doors grow up around you. None of them leads anywhere."
+    },
+    {
+     "name": "The Floor Is Lava",
+     "type": "short",
+     "category": "World",
+     "desc": "Stand still and you'll hop."
+    },
+    {
+     "name": "Santa Rain",
+     "type": "short",
+     "category": "World",
+     "desc": "Santas fall from the sky. Beard first."
+    },
+    {
+     "name": "You're Santa Now",
+     "type": "short",
+     "category": "Player",
+     "desc": "You're Santa Claus. There's no way back."
+    },
+    {
+     "name": "Air Delivery",
+     "type": "short",
+     "category": "World",
+     "desc": "A reindeer sleigh circles you and bombs you with presents."
+    },
+    {
+     "name": "Santa Is Watching",
+     "type": "short",
+     "category": "World",
+     "desc": "Wherever you turn, there's Santa."
+    },
+    {
+     "name": "Herring Under a Fur Coat",
+     "type": "short",
+     "category": "World",
+     "desc": "It's a Russian salad. First the herring falls. Then the coat."
+    },
+    {
+     "name": "Surprise Present",
+     "type": "short",
+     "category": "World",
+     "desc": "Boxes fall. Some of them go bang."
+    },
+    {
+     "name": "High at 23:59",
+     "type": "short",
+     "category": "Player",
+     "desc": "Hold on to the asphalt. It's holding on to you."
+    },
+    {
+     "name": "Lying in the Canal",
+     "type": "short",
+     "category": "Player",
+     "desc": "Your legs are done. Carp swim by and sympathise."
+    },
+    {
+     "name": "Greetings from the Planets",
+     "type": "short",
+     "category": "Player",
+     "desc": "Saturn wishes you health, Mars says hi."
+    },
+    {
+     "name": "Seeing Squirrels",
+     "type": "short",
+     "category": "Animals",
+     "desc": "The kind you see after too much champagne. She brought friends."
+    },
+    {
+     "name": "Time Ate Too Much",
+     "type": "short",
+     "category": "Time",
+     "desc": "The clock goes wherever it wants. The minutes are sticky."
+    },
+    {
+     "name": "The Reindeer Quit",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Real reindeer spiral off into the sky."
+    },
+    {
+     "name": "Bear with a Guitar",
+     "type": "short",
+     "category": "Animals",
+     "desc": "A polar bear is singing. You can't make out the words."
+    },
+    {
+     "name": "Office Party",
+     "type": "short",
+     "category": "Peds",
+     "desc": "The whole town has already celebrated."
+    },
+    {
+     "name": "Human Firecrackers",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians shoot up and pop in the sky."
+    },
+    {
+     "name": "Burn, Little Tree",
+     "type": "short",
+     "category": "World",
+     "desc": "Everyone dances around the tree. It grew right where you stood."
+    },
+    {
+     "name": "Midnight Bells",
+     "type": "short",
+     "category": "World",
+     "desc": "BONG. BONG. BONG. The whole town jumps on every strike."
+    },
+    {
+     "name": "New Year Every Three Seconds",
+     "type": "short",
+     "category": "Time",
+     "desc": "2027, 2028, 2029... You're getting old."
+    },
+    {
+     "name": "Address from the TV",
+     "type": "short",
+     "category": "World",
+     "desc": "TVs gather around you with something important to say."
+    },
+    {
+     "name": "String-Light City",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Cars shimmer like cheap string lights."
+    },
+    {
+     "name": "Enjoy Your Bath!",
+     "type": "short",
+     "category": "Player",
+     "desc": "You're in a bathtub. You drive a bathtub. Possibly in the wrong city."
+    },
+    {
+     "name": "Grandma's Carpet",
+     "type": "short",
+     "category": "Player",
+     "desc": "The carpet off grandma's wall came alive and is yanking you upwards."
+    },
+    {
+     "name": "January First",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Everyone's lying down. Nobody wants anything. Time crawls."
+    },
+    {
+     "name": "December 31st Forever",
+     "type": "short",
+     "category": "Time",
+     "desc": "One minute to midnight. It will never end."
+    },
+    {
+     "name": "Make a Wish",
+     "type": "short",
+     "category": "Player",
+     "desc": "Stand still for health. Drive for speed. Honk for the sky. Wishes are taken literally."
+    },
+    {
+     "name": "My New Year's Resolution",
+     "type": "short",
+     "category": "Player",
+     "desc": "You made a promise. Break it and your conscience hits first."
+    },
+    {
+     "name": "Secret Santa Gave Away Your Car",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "A pedestrian got the keys. You're a passenger now."
+    },
+    {
+     "name": "Short-Circuited Lights",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "A spark jumps from car to car. Sooner or later it'll get to you."
+    },
+    {
+     "name": "Living Christmas Tree",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Nobody bought a tree, so the pedestrians became one. It spins and blinks."
+    },
+    {
+     "name": "Black Ice, No Salt Trucks",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "No snow, but there's ice. Cars go where they were going, not where they steer."
+    },
+    {
+     "name": "Which One of You Is Santa?",
+     "type": "short",
+     "category": "Peds",
+     "desc": "He's among the pedestrians, without the beard. You'll hear a \"ho-ho\" near him. The rest get offended."
+    },
+    {
+     "name": "Invisible Snowball Fight",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians throw glowing snowballs at you. Dodge. Punch or honk to throw one back."
+    },
+    {
+     "name": "Advent Calendar",
+     "type": "short",
+     "category": "World",
+     "desc": "Every window is stronger than the last. Better not live to see the twenty-fifth."
+    },
+    {
+     "name": "A Year in a Minute",
+     "type": "short",
+     "category": "Time",
+     "desc": "Twelve months in a row, each with its own quirks."
+    },
+    {
+     "name": "One More Spoonful",
+     "type": "short",
+     "category": "Player",
+     "desc": "You overate. You can't go fast, but your burps knock people over."
+    },
+    {
+     "name": "Mass Mailing",
+     "type": "short",
+     "category": "Player",
+     "desc": "All your contacts are greeting you at once. Your phone's heating up."
+    },
+    {
+     "name": "Wrong Car, Happy New Year",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "All the cars are identical. Every eight seconds you're sitting in the wrong one."
+    },
+    {
+     "name": "Holiday Gridlock",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "December 31st, six p.m. Everyone's stuck, out of their cars and arguing."
+    },
+    {
+     "name": "Christmas Loan",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Debt collectors take your car piece by piece."
+    },
+    {
+     "name": "A Toast!",
+     "type": "short",
+     "category": "Player",
+     "desc": "You can't refuse. Every toast makes the world softer."
+    },
+    {
+     "name": "You're the Firework",
+     "type": "short",
+     "category": "Player",
+     "desc": "The fuse burns for five seconds. Everyone can see the show, especially you."
+    },
+    {
+     "name": "Falling Star",
+     "type": "short",
+     "category": "World",
+     "desc": "A star falls nearby. Get under it and you're lucky. If you don't, the asphalt is."
+    },
+    {
+     "name": "Forty Below",
+     "type": "short",
+     "category": "Player",
+     "desc": "You're freezing. Warm up with people, cars or movement, or you'll turn into an icicle."
+    },
+    {
+     "name": "Naughty or Nice",
+     "type": "short",
+     "category": "Player",
+     "desc": "For twenty seconds everything you do is written down. Then it's read out."
+    },
+    {
+     "name": "Karaoke in the Cold",
+     "type": "short",
+     "category": "Player",
+     "desc": "Hit the horn or jump right on the flash. Hit it and the crowd cheers. Miss and the crowd remembers."
+    },
+    {
+     "name": "Holiday Fortune-Telling",
+     "type": "short",
+     "category": "World",
+     "desc": "Predictions come true in five seconds. Every last one."
+    },
+    {
+     "name": "Kids in the Back Seat",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "They're going to grandma's and pressing everything that can be pressed."
+    },
+    {
+     "name": "GTA 1997",
+     "type": "short",
+     "category": "Player",
+     "desc": "The view from above, like the very first game. Good luck with the corners."
+    },
+    {
+     "name": "You're Under Surveillance",
+     "type": "short",
+     "category": "Player",
+     "desc": "You're only seen through street cameras. They switch as you walk away."
+    },
+    {
+     "name": "Director on Something",
+     "type": "short",
+     "category": "Player",
+     "desc": "A brilliant new angle every two seconds."
+    },
+    {
+     "name": "Through a Stranger's Eyes",
+     "type": "short",
+     "category": "Player",
+     "desc": "You see yourself through someone else's eyes. The eyes keep changing."
+    },
+    {
+     "name": "Vertigo",
+     "type": "short",
+     "category": "Player",
+     "desc": "The camera pulls away but you stay the same size. Hitchcock would be proud."
+    },
+    {
+     "name": "Face to Face",
+     "type": "short",
+     "category": "Player",
+     "desc": "The camera looks at you from the front. You'll find out what's ahead on impact."
+    },
+    {
+     "name": "Platformer",
+     "type": "short",
+     "category": "Player",
+     "desc": "Strictly side view. Now find the mushrooms and the princess."
+    },
+    {
+     "name": "Australia",
+     "type": "short",
+     "category": "Player",
+     "desc": "The world flipped upside down. You didn't."
+    },
+    {
+     "name": "Rewind",
+     "type": "short",
+     "category": "Time",
+     "desc": "Every nine seconds the tape jams and you're wound back."
+    },
+    {
+     "name": "Groundhog Day",
+     "type": "short",
+     "category": "Time",
+     "desc": "Every fifteen seconds everything goes back to its place: you, the cars, the people."
+    },
+    {
+     "name": "Wheel-Powered Clock",
+     "type": "short",
+     "category": "Time",
+     "desc": "Time only passes while you move. A hundred meters is two hours."
+    },
+    {
+     "name": "Theory of Relativity",
+     "type": "short",
+     "category": "Time",
+     "desc": "The faster you drive, the slower time goes. Signed by Einstein."
+    },
+    {
+     "name": "Overpriced Action Movie",
+     "type": "short",
+     "category": "Time",
+     "desc": "Every crash plays in slow motion. The budget isn't made of rubber."
+    },
+    {
+     "name": "Red Light, Green Light",
+     "type": "short",
+     "category": "Player",
+     "desc": "Don't move on \"freeze\". Whoever twitches goes flying."
+    },
+    {
+     "name": "The Bus from That Movie",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Go below 50 km/h and the bomb ticks. When it's done ticking, it's done."
+    },
+    {
+     "name": "Hot and Cold",
+     "type": "short",
+     "category": "World",
+     "desc": "There's treasure buried nearby. Follow the hints."
+    },
+    {
+     "name": "Rush Delivery",
+     "type": "short",
+     "category": "World",
+     "desc": "Reach the blue pillar of light in 35 seconds. The boss is on edge."
+    },
+    {
+     "name": "Commander Says",
+     "type": "short",
+     "category": "Player",
+     "desc": "Follow orders. If the commander didn't say it, don't."
+    },
+    {
+     "name": "No Left Turns",
+     "type": "short",
+     "category": "Player",
+     "desc": "Left turns are banned in this city. Completely."
+    },
+    {
+     "name": "Sumo",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "You're in the ring. The cars want you out, the ring won't let you go."
+    },
+    {
+     "name": "Tag",
+     "type": "short",
+     "category": "Peds",
+     "desc": "The red pedestrian is it. If they touch you, you're it."
+    },
+    {
+     "name": "The Last Sock Casino",
+     "type": "short",
+     "category": "Player",
+     "desc": "The wheel spins every eight seconds. The stake is you."
+    },
+    {
+     "name": "Trial by Pedestrians",
+     "type": "short",
+     "category": "Peds",
+     "desc": "A jury off the street decides if you're guilty. Of what doesn't matter."
+    },
+    {
+     "name": "Honest Traffic Cop",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Go over 80 and get a star. Drive nicely and stars are taken off."
+    },
+    {
+     "name": "Golden Chicken",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Catch it and everything will be fine. It disagrees."
+    },
+    {
+     "name": "Street Race",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "The cars around you bolted for the finish. Beat them to the yellow pillar."
+    },
+    {
+     "name": "Horn Catapult",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Honk and the car ahead flies off. Finally, a horn that works."
+    },
+    {
+     "name": "Jedi at the Wheel",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "The car ahead hovers in front of you. Honk or shoot to throw it."
+    },
+    {
+     "name": "Tank Recoil",
+     "type": "short",
+     "category": "Player",
+     "desc": "Every shot throws you back. Aim down in life."
+    },
+    {
+     "name": "Long-Distance Body Swap",
+     "type": "short",
+     "category": "Player",
+     "desc": "Shoot or swing a fist and you're standing where the one ahead was. And they're where you were."
+    },
+    {
+     "name": "The Midas Touch",
+     "type": "short",
+     "category": "Player",
+     "desc": "Everything you touch freezes into gold. Don't touch your sandwich."
+    },
+    {
+     "name": "Jetpack Without the Pack",
+     "type": "short",
+     "category": "Player",
+     "desc": "Hold jump (handbrake in a car) to fly up. Fuel for three seconds."
+    },
+    {
+     "name": "Involuntary Trailer",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "The nearest car is tied to you with an invisible rope. The driver is outraged."
+    },
+    {
+     "name": "Portals",
+     "type": "short",
+     "category": "World",
+     "desc": "Blue and orange. Go in one, fly out of the other."
+    },
+    {
+     "name": "Wandering Soul",
+     "type": "short",
+     "category": "Player",
+     "desc": "Every six seconds you're thrown to where a random pedestrian was."
+    },
+    {
+     "name": "Swapped Pedals",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Gas is brake, brake is gas. Did you buy that license?"
+    },
+    {
+     "name": "Office Zombie Virus",
+     "type": "short",
+     "category": "Peds",
+     "desc": "One pedestrian caught a case of the Mondays. It spreads by touch."
+    },
+    {
+     "name": "Flash Mob in Your Honor",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Pedestrians copy your every move: turning, running, jumping."
+    },
+    {
+     "name": "Don't Look Away",
+     "type": "short",
+     "category": "Peds",
+     "desc": "While you look at the pedestrians, they stand still. When you don't, they're closer."
+    },
+    {
+     "name": "Private Army off the Bus",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Five pedestrians decided you're their commander and armed themselves."
+    },
+    {
+     "name": "Everyone Arrests Everyone",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Every pedestrian is suddenly a cop. Everything will be arrested."
+    },
+    {
+     "name": "Blue vs. Red",
+     "type": "short",
+     "category": "Peds",
+     "desc": "The street split into two teams and is fighting. Nobody remembers why."
+    },
+    {
+     "name": "All Change",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Every seven seconds the drivers switch cars. Nobody has their own anymore."
+    },
+    {
+     "name": "The Snap",
+     "type": "short",
+     "category": "World",
+     "desc": "Half of everything disappears. Then it turns out it was a mistake."
+    },
+    {
+     "name": "Hitchhiker from Nowhere",
+     "type": "short",
+     "category": "Peds",
+     "desc": "A pedestrian gets in your car and tells you about life."
+    },
+    {
+     "name": "The City Obeys Your Pedal",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "All traffic goes exactly as fast as you. You stop, everyone stops."
+    },
+    {
+     "name": "Tilted City",
+     "type": "short",
+     "category": "World",
+     "desc": "Someone tilted the planet. Everything slowly slides one way, then another."
+    },
+    {
+     "name": "Autopilot with a Clown Degree",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "You're not the driver anymore. The car drives itself, and on foot your legs do the walking."
+    },
+    {
+     "name": "Unluckiest Driver Alive",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "The whole city is chasing one random car. For once it isn't yours."
+    },
+    {
+     "name": "Weather Under Your Hood",
+     "type": "short",
+     "category": "Weather",
+     "desc": "Speed up and a storm begins. Slow down and it's sunny."
+    },
+    {
+     "name": "The UFO Chose You",
+     "type": "short",
+     "category": "World",
+     "desc": "Beam. Lift. Examination. Returned to the wrong place."
+    },
+    {
+     "name": "Forgot to Pay the Power Bill",
+     "type": "short",
+     "category": "World",
+     "desc": "Midnight, the streetlights are out. The only thing glowing is you."
+    },
+    {
+     "name": "Black Hole Out for a Walk",
+     "type": "short",
+     "category": "World",
+     "desc": "A little black hole wanders nearby, sucks everyone in, then sneezes."
+    },
+    {
+     "name": "On a Rubber Band",
+     "type": "short",
+     "category": "Player",
+     "desc": "You're tied to this spot. You can leave, but not for long."
+    },
+    {
+     "name": "Chased by Yourself",
+     "type": "short",
+     "category": "Player",
+     "desc": "Your shadow runs in your footsteps, four seconds behind. Don't let it catch you."
+    },
+    {
+     "name": "You're in an RPG",
+     "type": "short",
+     "category": "Player",
+     "desc": "You get XP for everything. With every level the whole city feels your aura."
+    },
+    {
+     "name": "Mom in the Passenger Seat",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Mom can see the speedometer. Mom knows how to pull the handbrake."
+    },
+    {
+     "name": "The GPS Hates You",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "It guides you. It knows what you did last summer."
+    },
+    {
+     "name": "The Whole City Changed Its Mind",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "All the cars turn around at once and drive back just as fast."
+    },
+    {
+     "name": "Climbed Something",
+     "type": "instant",
+     "category": "Player",
+     "desc": "You're on the tallest roof around. Getting down is your problem."
+    },
+    {
+     "name": "Car Tower",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "The nearest cars stack into a tower right in front of you."
+    },
+    {
+     "name": "Emergency Brake",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "The car stops. You don't."
+    },
+    {
+     "name": "Group Photo",
+     "type": "instant",
+     "category": "Peds",
+     "desc": "Pedestrians line up in front of you. Say cheese."
+    },
+    {
+     "name": "You're Blocked In",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Cars parked around you, noses in. Politely."
+    },
+    {
+     "name": "Drivers on Roofs",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "All the drivers are sitting on the roof. The cars don't know."
+    },
+    {
+     "name": "Space Shrank",
+     "type": "instant",
+     "category": "World",
+     "desc": "Everything around is now twice as close to you."
+    },
+    {
+     "name": "Out of Phase",
+     "type": "instant",
+     "category": "World",
+     "desc": "The whole world was moved six meters to the right. They forgot you."
+    },
+    {
+     "name": "It Was a Dream",
+     "type": "instant",
+     "category": "Time",
+     "desc": "You're carried into the sky, then wake up in the same place. Or not yet?"
+    },
+    {
+     "name": "MISSION FAILED",
+     "type": "instant",
+     "category": "Player",
+     "desc": "Nobody explained what the mission was."
+    },
+    {
+     "name": "Police Prank",
+     "type": "instant",
+     "category": "Player",
+     "desc": "Five stars! In four seconds they'll admit it was a joke. Usually."
+    },
+    {
+     "name": "The Chosen One",
+     "type": "instant",
+     "category": "Peds",
+     "desc": "One pedestrian has been chosen. The sky awaits only them."
+    },
+    {
+     "name": "Long Time No See",
+     "type": "instant",
+     "category": "Peds",
+     "desc": "An old acquaintance appears right in front of you. You don't remember the name."
+    },
+    {
+     "name": "SURPRISE!",
+     "type": "instant",
+     "category": "Peds",
+     "desc": "There are ten people behind you and they're all yelling."
+    },
+    {
+     "name": "Heist of the Century",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "A random pedestrian is already driving your car. You aren't."
+    },
+    {
+     "name": "Lost Keys",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "You're outside, the car's locked, the keys are inside. A classic."
+    },
+    {
+     "name": "Heads or Tails",
+     "type": "instant",
+     "category": "Player",
+     "desc": "A coin decides whether you're healthy or barely."
+    },
+    {
+     "name": "Vehicle Inspection",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "The inspector looked at your car. It's either good as new or as good as his."
+    },
+    {
+     "name": "Airing Out",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Every car's windows popped out at once. Refreshing."
+    },
+    {
+     "name": "Lightning Knows Your Address",
+     "type": "instant",
+     "category": "Weather",
+     "desc": "One bolt. Delivered in person."
+    },
+    {
+     "name": "Ripples in the Asphalt",
+     "type": "instant",
+     "category": "World",
+     "desc": "Something big was dropped into the asphalt. The wave rolled out from you."
+    },
+    {
+     "name": "One Piano. Just for You",
+     "type": "instant",
+     "category": "World",
+     "desc": "Two seconds of shadow, then music."
+    },
+    {
+     "name": "Cow on the Hood",
+     "type": "instant",
+     "category": "Animals",
+     "desc": "She just decided to lie down. Drive around."
+    },
+    {
+     "name": "Your Bus Is Here",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "It arrived. From above. Fare paid."
+    },
+    {
+     "name": "Human Cannonball, but a Car",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "The nearest car is fired over the horizon."
+    },
+    {
+     "name": "The Ramp That Isn't There",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Your wheels found it."
+    },
+    {
+     "name": "Wrong Way",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Your car instantly goes backwards just as fast."
+    },
+    {
+     "name": "Broken Time Zone",
+     "type": "instant",
+     "category": "Time",
+     "desc": "What time is it? Correct answer: yes."
+    },
+    {
+     "name": "Get Down!",
+     "type": "instant",
+     "category": "Peds",
+     "desc": "Somebody yelled \"get down\" and everyone believed it."
+    },
+    {
+     "name": "Emergency Stop of the Planet",
+     "type": "instant",
+     "category": "World",
+     "desc": "Earth stopped for a second. Everyone without a seat belt kept going."
+    },
+    {
+     "name": "Perfect Parking",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "The cars around you instantly parked in a neat row. Perfectionists weep with joy."
+    },
+    {
+     "name": "You've Been Replaced",
+     "type": "instant",
+     "category": "Player",
+     "desc": "You and the nearest driver swapped lives. Theirs is moving right now."
+    },
+    {
+     "name": "Friendly Slap on the Back",
+     "type": "instant",
+     "category": "Player",
+     "desc": "From someone very strong. They missed you."
+    }
+   ]
+  },
+  {
+   "id": "absurd-chaos-ru",
+   "name": "Absurd Chaos (Russian)",
+   "author": "Kit1112",
+   "description": "257 абсурдных эффектов на русском, у каждого своя идея: порталы, салочки, вид сбоку, НЛО и вечное 31 декабря. The Russian version of Absurd Chaos: install one of the two.",
+   "version": "1.0.0",
+   "link": "https://github.com/Kit1112",
+   "updated": "2026-12-24T22:24:13+01:00",
+   "files": [
+    {
+     "path": "absurd.lua",
+     "size": 21247,
+     "sha256": "a78602907377825eba7bdbb365bdc0069c635a01a2478d78f692e712c4383f05"
+    },
+    {
+     "path": "big_ideas.lua",
+     "size": 64804,
+     "sha256": "5c79fa5ff201cde6e4f9c554f8db8b2be65d9e9d2fa55ebc67fc275ef79a96e0"
+    },
+    {
+     "path": "classics.lua",
+     "size": 15289,
+     "sha256": "9010def22b3c2885dfc66da4fb2bb4f155fb974aab91611bb4dc2efcaf723a8d"
+    },
+    {
+     "path": "corn_and_toilets.lua",
+     "size": 4309,
+     "sha256": "793ea98a727ef2fe034e004767547216ee1ee490199a772fdaab33f78230afd0"
+    },
+    {
+     "path": "effects_list.lua",
+     "size": 48528,
+     "sha256": "078d5534c07076416104d9fbf8debf81c52bc00bf9991d18b89b64dea422720f"
+    },
+    {
+     "path": "instant.lua",
+     "size": 23239,
+     "sha256": "d511bb16fa7725fd3f63ca9a07b7378d855072be44d16ea804b36ef7ba200339"
+    },
+    {
+     "path": "new_year.lua",
+     "size": 25590,
+     "sha256": "ac0e2c383948e0926df94b2e01bf006dcbef3cc30ba1e6f41c9c32cccc492b8a"
+    },
+    {
+     "path": "new_year_rules.lua",
+     "size": 37915,
+     "sha256": "baa7a2803f2ae3c9654c4d6ca1a657e6fc9e238710b68f07bae1dcf1a9de10ae"
+    },
+    {
+     "path": "odds_and_ends.lua",
+     "size": 27382,
+     "sha256": "98fab2686f683d6be7b9ecf0e51d3f40c71d69bdef01621c01321097d99d8ec7"
+    },
+    {
+     "path": "pack.json",
+     "size": 395,
+     "sha256": "00ba41d77f571d149b3ff7ce4c8a1202c91479896d3ceef58922858f175df95b"
+    }
+   ],
+   "effects": [
+    {
+     "name": "Кукурузное безумие",
+     "type": "short",
+     "category": "World"
+    },
+    {
+     "name": "Задний ход",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Все чужие машины несутся задом."
+    },
+    {
+     "name": "Всем стоять",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Все машины встают намертво, твоя тоже."
+    },
+    {
+     "name": "Машины-волчки",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машины крутятся на месте."
+    },
+    {
+     "name": "Колёсами вверх",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Все машины вокруг переворачиваются на крышу."
+    },
+    {
+     "name": "Машины-невидимки",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Чужие машины не видно, водители едут по воздуху."
+    },
+    {
+     "name": "Машины-призраки",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машины полупрозрачные."
+    },
+    {
+     "name": "Боковой ветер",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машины сносит вбок."
+    },
+    {
+     "name": "Свинарник на колёсах",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Все машины в грязи по крышу."
+    },
+    {
+     "name": "Моторы при смерти",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Двигатели всех чужих машин еле живы и дымят."
+    },
+    {
+     "name": "Глохнут все",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "У всех чужих машин глохнет мотор."
+    },
+    {
+     "name": "Двери настежь",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "У всех машин открываются все двери."
+    },
+    {
+     "name": "Машинная карусель",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машины кружат вокруг тебя."
+    },
+    {
+     "name": "Отталкиватель машин",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машины отлетают от тебя."
+    },
+    {
+     "name": "Машины-пузыри",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Чужие машины всплывают в воздух."
+    },
+    {
+     "name": "Все на тебя смотрят фарами",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машины разворачиваются носом к тебе."
+    },
+    {
+     "name": "Пьяные водители",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Чужие машины виляют."
+    },
+    {
+     "name": "Светомузыка",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Фары всех машин мигают."
+    },
+    {
+     "name": "Тачка-кузнечик",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Твоя машина всё время подпрыгивает."
+    },
+    {
+     "name": "Самолётный режим",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Разгонись, и машина взлетает."
+    },
+    {
+     "name": "Пинок под бампер",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Твоя машина мгновенно получает +60 м/с."
+    },
+    {
+     "name": "Черепаший режим",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Твоя машина не едет быстрее 20 км/ч."
+    },
+    {
+     "name": "Руки вверх",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Все вокруг сдаются."
+    },
+    {
+     "name": "Всем присесть",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Все вокруг в ужасе приседают."
+    },
+    {
+     "name": "Прыг-скок",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие прыгают без остановки."
+    },
+    {
+     "name": "Паломники",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Все идут к тебе."
+    },
+    {
+     "name": "Что уставились",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Все поворачиваются и смотрят на тебя."
+    },
+    {
+     "name": "Скороходы",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие двигаются втрое быстрее."
+    },
+    {
+     "name": "Сонное царство",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие еле шевелятся."
+    },
+    {
+     "name": "Город призраков",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие полупрозрачные."
+    },
+    {
+     "name": "Воздушные шарики",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие улетают вверх."
+    },
+    {
+     "name": "Массовый обморок",
+     "type": "instant",
+     "category": "Peds",
+     "desc": "Все вокруг валятся с ног."
+    },
+    {
+     "name": "Пылесос для людей",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожих затягивает к тебе."
+    },
+    {
+     "name": "Силовое поле",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Кто подошёл близко, тот отлетел."
+    },
+    {
+     "name": "Хоровод",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожих носит по кругу."
+    },
+    {
+     "name": "Великаны и гномы",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие разного роста: кто огромный, кто крошечный."
+    },
+    {
+     "name": "Бездонный магазин",
+     "type": "short",
+     "category": "Player",
+     "desc": "Патроны не кончаются."
+    },
+    {
+     "name": "Икота",
+     "type": "short",
+     "category": "Player",
+     "desc": "Тебя всё время подбрасывает на месте."
+    },
+    {
+     "name": "Банановая кожура",
+     "type": "short",
+     "category": "Player",
+     "desc": "Ты постоянно падаешь."
+    },
+    {
+     "name": "Ты призрак",
+     "type": "short",
+     "category": "Player",
+     "desc": "Ты полупрозрачный."
+    },
+    {
+     "name": "Пружины вместо ног",
+     "type": "short",
+     "category": "Player",
+     "desc": "Тебя регулярно запускает в небо, приземление мягкое."
+    },
+    {
+     "name": "Вертушка",
+     "type": "short",
+     "category": "Player",
+     "desc": "Тебя крутит на месте."
+    },
+    {
+     "name": "Сухая гроза",
+     "type": "short",
+     "category": "World",
+     "desc": "Молнии сверкают без остановки."
+    },
+    {
+     "name": "Огненное кольцо",
+     "type": "instant",
+     "category": "World",
+     "desc": "Вокруг тебя вспыхивает круг огня."
+    },
+    {
+     "name": "Салют",
+     "type": "short",
+     "category": "World",
+     "desc": "Взрывы высоко над головой."
+    },
+    {
+     "name": "Взрывной хвост",
+     "type": "short",
+     "category": "World",
+     "desc": "Пока движешься, позади тебя взрывается."
+    },
+    {
+     "name": "Стоп-кадр",
+     "type": "short",
+     "category": "World",
+     "desc": "Люди и чужие машины замирают на месте."
+    },
+    {
+     "name": "Встряска",
+     "type": "instant",
+     "category": "World",
+     "desc": "Всё вокруг разом подпрыгивает."
+    },
+    {
+     "name": "Велосипедный фонтан",
+     "type": "instant",
+     "category": "World",
+     "desc": "Вокруг появляются восемь великов и разлетаются."
+    },
+    {
+     "name": "Кукурузное поле",
+     "type": "short",
+     "category": "World",
+     "desc": "Вокруг тебя вырастает кукуруза."
+    },
+    {
+     "name": "Туалетный дождь",
+     "type": "short",
+     "category": "World",
+     "desc": "С неба падают унитазы."
+    },
+    {
+     "name": "Кукурузный вулкан",
+     "type": "short",
+     "category": "World",
+     "desc": "Из тебя фонтаном бьёт кукуруза."
+    },
+    {
+     "name": "Тыквоголовые",
+     "type": "short",
+     "category": "Peds",
+     "desc": "У прохожих вместо головы тыква."
+    },
+    {
+     "name": "Великий переезд",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Все везут на крыше диваны, кровати и пианино."
+    },
+    {
+     "name": "Унитаз судьбы",
+     "type": "short",
+     "category": "Player",
+     "desc": "Над тобой висит унитаз. Просто висит."
+    },
+    {
+     "name": "Белый медведь в отпуске",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Полярный медведь прилетел во Флориду и ищет тебя."
+    },
+    {
+     "name": "Куриная мафия",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Пятнадцать кур пришли поговорить."
+    },
+    {
+     "name": "Акулий торнадо",
+     "type": "short",
+     "category": "Animals",
+     "desc": "С неба падают акулы. Как в том самом кино."
+    },
+    {
+     "name": "НЛО забирает коров",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Коровы медленно улетают в небо."
+    },
+    {
+     "name": "Футбол броненосцами",
+     "type": "short",
+     "category": "Animals",
+     "desc": "В тебя пинают броненосцев."
+    },
+    {
+     "name": "Рояль в кустах",
+     "type": "short",
+     "category": "World",
+     "desc": "Каждые три секунды рядом падает рояль."
+    },
+    {
+     "name": "Не моргай",
+     "type": "short",
+     "category": "World",
+     "desc": "Тебя окружают манекены. С каждым разом они ближе."
+    },
+    {
+     "name": "Банановый выхлоп",
+     "type": "short",
+     "category": "World",
+     "desc": "Позади тебя остаётся след из бананов."
+    },
+    {
+     "name": "Кегельбан",
+     "type": "short",
+     "category": "World",
+     "desc": "Впереди вырастают кегли, сзади летит шар."
+    },
+    {
+     "name": "Полоса препятствий",
+     "type": "short",
+     "category": "World",
+     "desc": "Перед тобой постоянно вырастают диваны и конусы."
+    },
+    {
+     "name": "Сигнализация у всех",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Орёт каждая машина в квартале."
+    },
+    {
+     "name": "Море волнуется раз",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машины подпрыгивают волной, от тебя и дальше."
+    },
+    {
+     "name": "Вальс машин",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машины плавно вальсируют: влево, вправо, влево."
+    },
+    {
+     "name": "Лоурайдеры",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Весь трафик прыгает на гидравлике."
+    },
+    {
+     "name": "Чехарда",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Две случайные машины каждую секунду меняются местами."
+    },
+    {
+     "name": "Аварийка-дискотека",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Поворотники мигают как попало."
+    },
+    {
+     "name": "Тормоза придумали трусы",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Твоя машина не едет медленнее 90 км/ч."
+    },
+    {
+     "name": "Все паркуются боком",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машины ложатся на бок и так и едут."
+    },
+    {
+     "name": "Здрасьте!",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Случайный прохожий возникает прямо перед носом."
+    },
+    {
+     "name": "Лёд под ногами",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожих несёт вперёд, как на катке."
+    },
+    {
+     "name": "Лифт в небо",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Каждую секунду кто-нибудь внезапно уезжает наверх."
+    },
+    {
+     "name": "Дышащие люди",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие надуваются и сдуваются."
+    },
+    {
+     "name": "Тише едешь",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Замри и отомри: все застывают каждые три секунды."
+    },
+    {
+     "name": "Автограф-сессия",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Ты знаменитость: толпа ходит за тобой по кругу."
+    },
+    {
+     "name": "Реактивный пердёж",
+     "type": "short",
+     "category": "Player",
+     "desc": "Время от времени тебя резко уносит вперёд."
+    },
+    {
+     "name": "Обратный отсчёт",
+     "type": "short",
+     "category": "Player",
+     "desc": "10, 9, 8... Что будет на нуле, не знает никто."
+    },
+    {
+     "name": "Наковальня судьбы",
+     "type": "short",
+     "category": "World",
+     "desc": "Как в мультике. Смотри вверх."
+    },
+    {
+     "name": "Кит падает",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Кит и немного философии."
+    },
+    {
+     "name": "Нимб из пончиков",
+     "type": "short",
+     "category": "Player",
+     "desc": "Ты святой покровитель перекусов."
+    },
+    {
+     "name": "Корабль-призрак на привязи",
+     "type": "short",
+     "category": "World",
+     "desc": "Летучий Голландец взял тебя на буксир."
+    },
+    {
+     "name": "Очередь в туалет",
+     "type": "short",
+     "category": "Player",
+     "desc": "Унитазы идут за тобой. Они занимали."
+    },
+    {
+     "name": "Тостеры в атаке",
+     "type": "short",
+     "category": "World",
+     "desc": "Тостеры прыгают на тебя. Один с хлебом."
+    },
+    {
+     "name": "Крокодил с двумя мнениями",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Двухголовый аллигатор. Головы спорят, кто первый."
+    },
+    {
+     "name": "Енотовидная налоговая",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Еноты пришли проверить твои карманы."
+    },
+    {
+     "name": "Дельфины в асфальте",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Асфальт жидкий, если ты дельфин."
+    },
+    {
+     "name": "Корова-маршрутка",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Мимо проносятся коровы. Остановка по требованию."
+    },
+    {
+     "name": "Свинья в небе",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Ты говорил(а): когда свиньи полетят."
+    },
+    {
+     "name": "Петух-будильник",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Ку-ка-ре-ку. Встал. Ку-ка-ре-ку. Лёг."
+    },
+    {
+     "name": "Крабий трафик",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Все едут боком."
+    },
+    {
+     "name": "Пять секунд назад",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Все машины то едут, то передумали."
+    },
+    {
+     "name": "Ноль градусов по компасу",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Все машины внезапно смотрят на север."
+    },
+    {
+     "name": "Светофор сломался",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Красный. Зелёный. Красный. Зелёный."
+    },
+    {
+     "name": "Торнадо для бедных",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Крутит всех, но невысоко."
+    },
+    {
+     "name": "Горячая картошка",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Одна машина рядом хлопнет. Какая, не скажем."
+    },
+    {
+     "name": "Парковка на потолке",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машины висят над дорогой и ждут."
+    },
+    {
+     "name": "Почётный эскорт",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машины едут с тобой, как с президентом."
+    },
+    {
+     "name": "Такси из преисподней",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Мимо проносятся бульдозеры. Без водителей. Без причины."
+    },
+    {
+     "name": "Руль из желе",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Твоя машина виляет, как хвост."
+    },
+    {
+     "name": "Нос по ветру",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Твоя машина каждые четыре секунды сама решает, куда ехать."
+    },
+    {
+     "name": "Паровозик из Ромашково",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Все машины встают за тобой гуськом."
+    },
+    {
+     "name": "Домино",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие падают по очереди, от ближних к дальним."
+    },
+    {
+     "name": "Кротовые норы",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие проваливаются под землю по пояс и выскакивают."
+    },
+    {
+     "name": "Смена мест",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие меняются местами, никто не удивлён."
+    },
+    {
+     "name": "Все в центр!",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Дискотека. Мужчины приглашают. Все приглашены."
+    },
+    {
+     "name": "Фотограф города",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Замерли! Улыбочку! Вспышка!"
+    },
+    {
+     "name": "Невидимый гопник",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Кто-то толкает прохожих. Никого нет."
+    },
+    {
+     "name": "Конь ходит буквой Г",
+     "type": "short",
+     "category": "Player",
+     "desc": "Два вперёд, один вбок. Ты фигура."
+    },
+    {
+     "name": "Интернет тормозит",
+     "type": "short",
+     "category": "Player",
+     "desc": "Лаги. Но в жизни."
+    },
+    {
+     "name": "Ты батарейка",
+     "type": "short",
+     "category": "Player",
+     "desc": "Искришь и бьёшь током. Себя тоже."
+    },
+    {
+     "name": "Режим экономии",
+     "type": "short",
+     "category": "Time",
+     "desc": "У реальности садится аккумулятор."
+    },
+    {
+     "name": "Реальность не прогрузилась",
+     "type": "short",
+     "category": "World",
+     "desc": "Картинка меняется каждые три секунды. Ищем нормальную."
+    },
+    {
+     "name": "Лабиринт из дверей",
+     "type": "short",
+     "category": "World",
+     "desc": "Вокруг вырастают двери. Ни одна никуда не ведёт."
+    },
+    {
+     "name": "Пол это лава",
+     "type": "short",
+     "category": "World",
+     "desc": "Стоишь на месте, значит, подпрыгиваешь."
+    },
+    {
+     "name": "Дедопад",
+     "type": "short",
+     "category": "World",
+     "desc": "С неба падают Деды Морозы. Борода вперёд."
+    },
+    {
+     "name": "Ты теперь Дед",
+     "type": "short",
+     "category": "Player",
+     "desc": "Ты Дед Мороз. Обратной дороги нет."
+    },
+    {
+     "name": "Доставка с неба",
+     "type": "short",
+     "category": "World",
+     "desc": "Сани с оленями кружат над тобой и бомбят подарками."
+    },
+    {
+     "name": "Дед Мороз следит",
+     "type": "short",
+     "category": "World",
+     "desc": "Куда ни повернись, перед тобой Дед Мороз."
+    },
+    {
+     "name": "Селёдка под шубой",
+     "type": "short",
+     "category": "World",
+     "desc": "Сначала падает селёдка. Потом шуба."
+    },
+    {
+     "name": "Подарок с сюрпризом",
+     "type": "short",
+     "category": "World",
+     "desc": "Падают коробки. Некоторые хлопают."
+    },
+    {
+     "name": "Приход в 23:59",
+     "type": "short",
+     "category": "Player",
+     "desc": "Держись за асфальт. Он тоже держится за тебя."
+    },
+    {
+     "name": "Лежу в канале",
+     "type": "short",
+     "category": "Player",
+     "desc": "Ноги всё. Рядом плавают карпы и сочувствуют."
+    },
+    {
+     "name": "Планеты поздравляют",
+     "type": "short",
+     "category": "Player",
+     "desc": "Сатурн желает здоровья, Марс передаёт привет."
+    },
+    {
+     "name": "Белочка пришла",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Та самая. С подругами."
+    },
+    {
+     "name": "Время обожралось",
+     "type": "short",
+     "category": "Time",
+     "desc": "Часы идут куда хотят, минуты липкие."
+    },
+    {
+     "name": "Олени уволились",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Настоящие олени уходят в небо по спирали."
+    },
+    {
+     "name": "Медведь с гитарой",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Белый медведь поёт. Слов не разобрать."
+    },
+    {
+     "name": "Корпоратив",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Весь город уже отметил."
+    },
+    {
+     "name": "Люди-петарды",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие взлетают и хлопают в небе."
+    },
+    {
+     "name": "Ёлочка, гори",
+     "type": "short",
+     "category": "World",
+     "desc": "Все водят хоровод вокруг ёлки. Ёлка выросла там, где ты стоял."
+    },
+    {
+     "name": "Куранты",
+     "type": "short",
+     "category": "World",
+     "desc": "БОМ. БОМ. БОМ. С каждым ударом подпрыгивает весь город."
+    },
+    {
+     "name": "Новый год каждые три секунды",
+     "type": "short",
+     "category": "Time",
+     "desc": "2027, 2028, 2029... Ты стареешь."
+    },
+    {
+     "name": "Обращение телевизора",
+     "type": "short",
+     "category": "World",
+     "desc": "Телевизоры собрались вокруг и хотят сказать важное."
+    },
+    {
+     "name": "Город-гирлянда",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машины переливаются, как дешёвая гирлянда."
+    },
+    {
+     "name": "С лёгким паром!",
+     "type": "short",
+     "category": "Player",
+     "desc": "Ты в ванне. Едешь в ванне. Возможно, не в том городе."
+    },
+    {
+     "name": "Ковёр со стены",
+     "type": "short",
+     "category": "Player",
+     "desc": "Бабушкин ковёр ожил и несёт тебя вверх рывками."
+    },
+    {
+     "name": "Первое января",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Все лежат. Ничего не хочется. Время еле ползёт."
+    },
+    {
+     "name": "31 декабря навсегда",
+     "type": "short",
+     "category": "Time",
+     "desc": "До полуночи одна минута. Она никогда не кончится."
+    },
+    {
+     "name": "Загадай желание",
+     "type": "short",
+     "category": "Player",
+     "desc": "Стой, чтобы получить здоровье. Едь, чтобы получить скорость. Гуднёшь, получишь небо. Исполняют дословно."
+    },
+    {
+     "name": "С первого января я не...",
+     "type": "short",
+     "category": "Player",
+     "desc": "Ты дал(а) обещание. Нарушишь, и совесть ударит первой."
+    },
+    {
+     "name": "Тайный Санта подарил твою машину",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Прохожий получил ключи. Ты теперь пассажир."
+    },
+    {
+     "name": "Гирлянду замкнуло",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Искра скачет с машины на машину. Рано или поздно доскачет до тебя."
+    },
+    {
+     "name": "Живая ёлка",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Ёлку не купили, поэтому прохожие стали ёлкой. Она крутится и мигает."
+    },
+    {
+     "name": "Гололёд, коммунальщики спят",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Снега нет, а лёд есть. Машины едут туда, куда ехали, а не куда рулят."
+    },
+    {
+     "name": "Кто из вас Дед Мороз?",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Он среди прохожих, без бороды. Рядом с ним слышно «хо-хо». Остальные обижаются."
+    },
+    {
+     "name": "Битва невидимыми снежками",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие кидаются в тебя светящимися снежками. Уворачивайся. Удар или гудок бросает в ответ."
+    },
+    {
+     "name": "Адвент-календарь",
+     "type": "short",
+     "category": "World",
+     "desc": "Каждое окошко сильнее предыдущего. До двадцать пятого лучше не доживать."
+    },
+    {
+     "name": "Год за минуту",
+     "type": "short",
+     "category": "Time",
+     "desc": "Двенадцать месяцев подряд, у каждого свои странности."
+    },
+    {
+     "name": "Ещё одна ложечка",
+     "type": "short",
+     "category": "Player",
+     "desc": "Ты объелся(ась). Быстро не получается, зато отрыжка сносит людей."
+    },
+    {
+     "name": "Массовая рассылка",
+     "type": "short",
+     "category": "Player",
+     "desc": "Тебя поздравляют все контакты сразу. Телефон греется."
+    },
+    {
+     "name": "Ирония судьбы, или С лёгким газом",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Все машины одинаковые. Каждые восемь секунд ты сидишь не в своей."
+    },
+    {
+     "name": "Пробка девять баллов",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "31 декабря, шесть вечера. Все встали, вышли и ругаются."
+    },
+    {
+     "name": "Кредит на подарки",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Коллекторы забирают твою машину по частям."
+    },
+    {
+     "name": "Тост!",
+     "type": "short",
+     "category": "Player",
+     "desc": "Отказываться нельзя. С каждым тостом мир всё мягче."
+    },
+    {
+     "name": "Ты фейерверк",
+     "type": "short",
+     "category": "Player",
+     "desc": "Фитиль горит пять секунд. Салют виден всем, особенно тебе."
+    },
+    {
+     "name": "Падающая звезда",
+     "type": "short",
+     "category": "World",
+     "desc": "Звезда падает рядом. Успей под неё, и повезёт. Не успеешь, повезёт асфальту."
+    },
+    {
+     "name": "Минус сорок",
+     "type": "short",
+     "category": "Player",
+     "desc": "Ты мёрзнешь. Грейся о людей, машины или движение, иначе станешь сосулькой."
+    },
+    {
+     "name": "Список хороших и плохих",
+     "type": "short",
+     "category": "Player",
+     "desc": "Двадцать секунд за тобой записывают всё. Потом зачитают."
+    },
+    {
+     "name": "Караоке на морозе",
+     "type": "short",
+     "category": "Player",
+     "desc": "Жми гудок или прыжок точно на вспышку. Попал, толпа ликует. Мимо, толпа помнит."
+    },
+    {
+     "name": "Гадание на Святки",
+     "type": "short",
+     "category": "World",
+     "desc": "Предсказания сбываются через пять секунд. Все до одного."
+    },
+    {
+     "name": "Дети на заднем сиденье",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Они едут к бабушке и нажимают всё, что нажимается."
+    },
+    {
+     "name": "GTA 1997",
+     "type": "short",
+     "category": "Player",
+     "desc": "Вид сверху, как в самой первой части. Удачи с поворотами."
+    },
+    {
+     "name": "Ты под наблюдением",
+     "type": "short",
+     "category": "Player",
+     "desc": "Тебя видно только через уличные камеры. Они переключаются, когда ты уходишь."
+    },
+    {
+     "name": "Режиссёр под веществами",
+     "type": "short",
+     "category": "Player",
+     "desc": "Каждые две секунды новый гениальный ракурс."
+    },
+    {
+     "name": "Глазами прохожего",
+     "type": "short",
+     "category": "Player",
+     "desc": "Ты видишь себя чужими глазами. Чужие глаза всё время меняются."
+    },
+    {
+     "name": "Головокружение",
+     "type": "short",
+     "category": "Player",
+     "desc": "Камера уезжает, а ты остаёшься того же размера. Хичкок был бы доволен."
+    },
+    {
+     "name": "Лицом к лицу",
+     "type": "short",
+     "category": "Player",
+     "desc": "Камера смотрит на тебя спереди. Что впереди, узнаешь в момент удара."
+    },
+    {
+     "name": "Платформер",
+     "type": "short",
+     "category": "Player",
+     "desc": "Вид строго сбоку. Осталось найти грибы и принцессу."
+    },
+    {
+     "name": "Австралия",
+     "type": "short",
+     "category": "Player",
+     "desc": "Мир перевернулся вверх ногами. Ты нет."
+    },
+    {
+     "name": "Перемотка",
+     "type": "short",
+     "category": "Time",
+     "desc": "Каждые девять секунд плёнку заедает, и тебя отматывает назад."
+    },
+    {
+     "name": "День сурка",
+     "type": "short",
+     "category": "Time",
+     "desc": "Каждые пятнадцать секунд всё возвращается на свои места: ты, машины, прохожие."
+    },
+    {
+     "name": "Сутки от колёс",
+     "type": "short",
+     "category": "Time",
+     "desc": "Время идёт, только пока ты движешься. Сто метров это два часа."
+    },
+    {
+     "name": "Теория относительности",
+     "type": "short",
+     "category": "Time",
+     "desc": "Чем быстрее ты едешь, тем медленнее время. Эйнштейн подписал."
+    },
+    {
+     "name": "Слишком дорогой боевик",
+     "type": "short",
+     "category": "Time",
+     "desc": "Любое столкновение показывают в замедлении. Бюджет не резиновый."
+    },
+    {
+     "name": "Раз, два, три, замри",
+     "type": "short",
+     "category": "Player",
+     "desc": "На «замри» не двигайся. Кто шевельнулся, тот улетел."
+    },
+    {
+     "name": "Автобус из фильма «Скорость»",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Едешь медленнее 50 км/ч, бомба тикает. Дотикает, значит, дотикает."
+    },
+    {
+     "name": "Горячо-холодно",
+     "type": "short",
+     "category": "World",
+     "desc": "Где-то рядом закопан клад. Иди на подсказки."
+    },
+    {
+     "name": "Срочная доставка",
+     "type": "short",
+     "category": "World",
+     "desc": "Успей к синему столбу света за 35 секунд. Начальник нервный."
+    },
+    {
+     "name": "Командир сказал",
+     "type": "short",
+     "category": "Player",
+     "desc": "Выполняй приказы. Если командир не говорил, не выполняй."
+    },
+    {
+     "name": "Налево нельзя",
+     "type": "short",
+     "category": "Player",
+     "desc": "В этом городе запрещены левые повороты. Совсем."
+    },
+    {
+     "name": "Сумо",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Ты на ринге. Машины хотят тебя вытолкнуть, ринг не хочет тебя отпускать."
+    },
+    {
+     "name": "Салочки",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Красный прохожий водит. Осалит тебя, и водить будешь ты."
+    },
+    {
+     "name": "Казино «Последний носок»",
+     "type": "short",
+     "category": "Player",
+     "desc": "Каждые восемь секунд крутится рулетка. Ставка это ты."
+    },
+    {
+     "name": "Суд прохожих",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Присяжные с улицы решают, виновен ли ты. В чём, неважно."
+    },
+    {
+     "name": "Честный гаишник",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Едешь быстрее 80, получаешь звезду. Едешь аккуратно, звёзды снимают."
+    },
+    {
+     "name": "Золотая курица",
+     "type": "short",
+     "category": "Animals",
+     "desc": "Поймай её, и всё станет хорошо. Она против."
+    },
+    {
+     "name": "Уличные гонки",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Соседние машины рванули к финишу. Обгони их до жёлтого столба."
+    },
+    {
+     "name": "Гудок-катапульта",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Посигналь, и машина впереди улетит. Наконец-то гудок работает."
+    },
+    {
+     "name": "Джедай за рулём",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Машина впереди парит перед тобой. Гудок или выстрел бросает её вперёд."
+    },
+    {
+     "name": "Отдача как у танка",
+     "type": "short",
+     "category": "Player",
+     "desc": "Каждый выстрел отбрасывает тебя назад. Стреляй вниз по жизни."
+    },
+    {
+     "name": "Обмен телами на расстоянии",
+     "type": "short",
+     "category": "Player",
+     "desc": "Выстрелил или прицелился кулаком, и ты уже на месте того, кто впереди. А он на твоём."
+    },
+    {
+     "name": "Прикосновение Мидаса",
+     "type": "short",
+     "category": "Player",
+     "desc": "Всё, чего ты коснёшься, застывает золотом. Не трогай бутерброд."
+    },
+    {
+     "name": "Реактивный ранец без ранца",
+     "type": "short",
+     "category": "Player",
+     "desc": "Держи прыжок (в машине ручник), и летишь вверх. Топлива на три секунды."
+    },
+    {
+     "name": "Прицеп по принуждению",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Ближайшая машина привязана к тебе невидимым тросом. Водитель возмущён."
+    },
+    {
+     "name": "Порталы",
+     "type": "short",
+     "category": "World",
+     "desc": "Синий и оранжевый. Войдёшь в один, вылетишь из другого."
+    },
+    {
+     "name": "Кочующая душа",
+     "type": "short",
+     "category": "Player",
+     "desc": "Каждые шесть секунд тебя перебрасывает на место случайного прохожего."
+    },
+    {
+     "name": "Педали перепутаны",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Газ это тормоз, тормоз это газ. Права купил(а)?"
+    },
+    {
+     "name": "Офисный зомби-вирус",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Один прохожий заразился понедельником. Он передаётся касанием."
+    },
+    {
+     "name": "Флешмоб имени тебя",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожие повторяют каждое твоё движение: поворот, бег, прыжок."
+    },
+    {
+     "name": "Не отворачивайся",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Пока ты смотришь на прохожих, они стоят. Когда не смотришь, они уже ближе."
+    },
+    {
+     "name": "Личная армия из маршрутки",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Пятеро прохожих решили, что ты их командир, и вооружились."
+    },
+    {
+     "name": "Все арестовывают всех",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Каждый прохожий внезапно полицейский. Арестовано будет всё."
+    },
+    {
+     "name": "Синие против красных",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Улица поделилась на две команды и дерётся. За что, никто не помнит."
+    },
+    {
+     "name": "Пересадка",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Водители каждые семь секунд меняются машинами. Своей больше нет ни у кого."
+    },
+    {
+     "name": "Щелчок",
+     "type": "short",
+     "category": "World",
+     "desc": "Половина всего исчезает. Потом выясняется, что по ошибке."
+    },
+    {
+     "name": "Попутчик из ниоткуда",
+     "type": "short",
+     "category": "Peds",
+     "desc": "Прохожий садится к тебе в машину и рассказывает про жизнь."
+    },
+    {
+     "name": "Город слушается твоей педали",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Весь трафик едет ровно с твоей скоростью. Встал ты, встали все."
+    },
+    {
+     "name": "Город накренился",
+     "type": "short",
+     "category": "World",
+     "desc": "Планету наклонили. Всё медленно сползает в одну сторону, потом в другую."
+    },
+    {
+     "name": "Автопилот с дипломом клоуна",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Ты больше не водитель. Машина едет сама, пешком ноги идут сами."
+    },
+    {
+     "name": "Самый невезучий водитель",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Весь город гонится за одной случайной машиной. На этот раз не за твоей."
+    },
+    {
+     "name": "Погода у тебя под капотом",
+     "type": "short",
+     "category": "Weather",
+     "desc": "Гонишь, и начинается буря. Сбавляешь, и солнце."
+    },
+    {
+     "name": "НЛО выбрало тебя",
+     "type": "short",
+     "category": "World",
+     "desc": "Луч. Подъём. Осмотр. Возврат не туда."
+    },
+    {
+     "name": "Забыли заплатить за свет",
+     "type": "short",
+     "category": "World",
+     "desc": "Полночь, фонари погасли. Светишься только ты."
+    },
+    {
+     "name": "Чёрная дыра на прогулке",
+     "type": "short",
+     "category": "World",
+     "desc": "Маленькая чёрная дыра бродит рядом, всех засасывает, а потом чихает."
+    },
+    {
+     "name": "На резинке",
+     "type": "short",
+     "category": "Player",
+     "desc": "Тебя привязали к этому месту. Отойти можно, но ненадолго."
+    },
+    {
+     "name": "Погоня от себя",
+     "type": "short",
+     "category": "Player",
+     "desc": "Твоя тень бежит по твоим следам с опозданием в четыре секунды. Не дай ей догнать."
+    },
+    {
+     "name": "Ты в RPG",
+     "type": "short",
+     "category": "Player",
+     "desc": "За всё дают опыт. С новым уровнем весь город чувствует твою ауру."
+    },
+    {
+     "name": "Мама на пассажирском",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Мама видит спидометр. Мама умеет дёргать ручник."
+    },
+    {
+     "name": "Навигатор ненавидит тебя",
+     "type": "short",
+     "category": "Vehicles",
+     "desc": "Он ведёт тебя. Он помнит, что ты сделал(а) прошлым летом."
+    },
+    {
+     "name": "Весь город передумал",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Все машины разом разворачиваются и едут обратно с той же скоростью."
+    },
+    {
+     "name": "Залез куда-то",
+     "type": "instant",
+     "category": "Player",
+     "desc": "Ты на самой высокой крыше поблизости. Как слезать, думай сам(а)."
+    },
+    {
+     "name": "Башня из машин",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Ближайшие машины складываются в башню прямо перед тобой."
+    },
+    {
+     "name": "Стоп-кран",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Машина останавливается. Ты нет."
+    },
+    {
+     "name": "Групповое фото",
+     "type": "instant",
+     "category": "Peds",
+     "desc": "Прохожие выстроились перед тобой в ряд. Скажи «сыр»."
+    },
+    {
+     "name": "Тебя заблокировали",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Машины припарковались вокруг тебя носом внутрь. Вежливо."
+    },
+    {
+     "name": "Водители на крышах",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Все водители сидят на крышах. Машины об этом не знают."
+    },
+    {
+     "name": "Пространство съёжилось",
+     "type": "instant",
+     "category": "World",
+     "desc": "Всё вокруг стало вдвое ближе к тебе."
+    },
+    {
+     "name": "Сдвиг по фазе",
+     "type": "instant",
+     "category": "World",
+     "desc": "Весь мир подвинули на шесть метров вправо. Тебя забыли."
+    },
+    {
+     "name": "Это был сон",
+     "type": "instant",
+     "category": "Time",
+     "desc": "Тебя уносит в небо, ты просыпаешься там же. Или ещё нет?"
+    },
+    {
+     "name": "МИССИЯ ПРОВАЛЕНА",
+     "type": "instant",
+     "category": "Player",
+     "desc": "Что за миссия, никто не объяснил."
+    },
+    {
+     "name": "Розыгрыш от полиции",
+     "type": "instant",
+     "category": "Player",
+     "desc": "Пять звёзд! Через четыре секунды признаются, что пошутили. Обычно."
+    },
+    {
+     "name": "Избранный",
+     "type": "instant",
+     "category": "Peds",
+     "desc": "Один прохожий избран. Небо ждёт именно его."
+    },
+    {
+     "name": "Сколько лет, сколько зим",
+     "type": "instant",
+     "category": "Peds",
+     "desc": "Старый знакомый возник вплотную. Имени ты не помнишь."
+    },
+    {
+     "name": "СЮРПРИЗ!",
+     "type": "instant",
+     "category": "Peds",
+     "desc": "За твоей спиной десять человек, и все кричат."
+    },
+    {
+     "name": "Угон века",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Случайный прохожий уже за рулём твоей машины. Ты уже нет."
+    },
+    {
+     "name": "Потеряны ключи",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Ты снаружи, машина закрыта, ключи внутри. Классика."
+    },
+    {
+     "name": "Орёл или решка",
+     "type": "instant",
+     "category": "Player",
+     "desc": "Монетка решит, здоров(а) ты или почти нет."
+    },
+    {
+     "name": "Техосмотр",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Инспектор посмотрел на машину. Либо как новая, либо как была у него."
+    },
+    {
+     "name": "Проветривание",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "У всех машин разом вылетели стёкла. Свежо."
+    },
+    {
+     "name": "Молния знает твой адрес",
+     "type": "instant",
+     "category": "Weather",
+     "desc": "Один разряд. Лично в руки."
+    },
+    {
+     "name": "Круги на асфальте",
+     "type": "instant",
+     "category": "World",
+     "desc": "В асфальт уронили что-то большое. Волна пошла от тебя наружу."
+    },
+    {
+     "name": "Рояль. Один. Лично тебе",
+     "type": "instant",
+     "category": "World",
+     "desc": "Две секунды тени, потом музыка."
+    },
+    {
+     "name": "Корова на капоте",
+     "type": "instant",
+     "category": "Animals",
+     "desc": "Она просто решила прилечь. Объезжай."
+    },
+    {
+     "name": "Автобус подан",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Приехал. Сверху. Проезд оплачен."
+    },
+    {
+     "name": "Человек-ядро, но машина",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Ближайшая машина выстреливает за горизонт."
+    },
+    {
+     "name": "Трамплин, которого нет",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Ты нашёл(а) его колёсами."
+    },
+    {
+     "name": "Не в ту сторону",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Твоя машина мгновенно едет назад с той же скоростью."
+    },
+    {
+     "name": "Часовой пояс сломался",
+     "type": "instant",
+     "category": "Time",
+     "desc": "Который час? Правильный ответ: да."
+    },
+    {
+     "name": "Ложись!",
+     "type": "instant",
+     "category": "Peds",
+     "desc": "Кто-то крикнул «ложись», и все поверили."
+    },
+    {
+     "name": "Экстренное торможение планеты",
+     "type": "instant",
+     "category": "World",
+     "desc": "Земля остановилась на секунду. Все, кто не пристёгнут, поехали дальше."
+    },
+    {
+     "name": "Идеальная парковка",
+     "type": "instant",
+     "category": "Vehicles",
+     "desc": "Машины вокруг мгновенно припарковались ровным рядом. Перфекционисты плачут от счастья."
+    },
+    {
+     "name": "Тебя подменили",
+     "type": "instant",
+     "category": "Player",
+     "desc": "Ты и ближайший водитель поменялись жизнями. Его жизнь сейчас едет."
+    },
+    {
+     "name": "Дружеский хлопок по спине",
+     "type": "instant",
+     "category": "Player",
+     "desc": "От кого-то очень сильного. Он соскучился."
+    }
+   ]
+  },
+  {
    "id": "example-lua",
    "name": "Example Lua",
    "author": "Ghostdudes",
